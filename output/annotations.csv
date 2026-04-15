@@ -1,0 +1,181 @@
+utterance_id,utterance,source_domain,annotator_id,primary_intent,secondary_intent,entities,slots,sentiment,is_ambiguous,ambiguity_reason,confidence
+ec7e6fce,turn off the living room lights,smart_home,1,smart_home,,"[{'text': 'living room lights', 'type': 'DEVICE', 'start': 10, 'end': 27}, {'text': 'living room', 'type': 'LOCATION', 'start': 10, 'end': 22}]",{},neutral,False,,1.0
+ec7e6fce,turn off the living room lights,smart_home,2,smart_home,,"[{'text': 'living room', 'type': 'LOCATION', 'start': 12, 'end': 23}, {'text': 'lights', 'type': 'DEVICE', 'start': 24, 'end': 29}]",{'ACTION': 'turn off'},urgent,False,,0.7
+ec7e6fce,turn off the living room lights,smart_home,3,smart_home,,"[{'text': 'living room lights', 'type': 'DEVICE', 'start': 13, 'end': 30}]",{'action': 'turn off'},polite,False,,0.95
+0779f387,set the thermostat to 72,smart_home,1,smart_home,,"[{'text': '72', 'type': 'TEMPERATURE', 'start': 17, 'end': 19}]",{'temperature': '72'},neutral,False,,1.0
+0779f387,set the thermostat to 72,smart_home,2,shopping,,"[{'text': 'thermostat', 'type': 'DEVICE', 'start': 13, 'end': 22}, {'text': '72', 'type': 'TEMPERATURE', 'start': 26, 'end': 28}]",{'temperature': '72'},urgent,False,,0.35
+0779f387,set the thermostat to 72,smart_home,3,smart_home,,"[{'text': '72', 'type': 'TEMPERATURE', 'start': 17, 'end': 19}]",{'temperature': '72'},polite,False,,0.95
+11f7f3d4,lock the front door,smart_home,1,smart_home,,"[{'text': 'front door', 'type': 'LOCATION', 'start': 9, 'end': 19}]",{},neutral,False,,1.0
+11f7f3d4,lock the front door,smart_home,2,smart_home,,"[{'text': 'front door', 'type': 'LOCATION', 'start': 5, 'end': 14}, {'text': 'lock', 'type': 'ACTION', 'start': 0, 'end': 4}]",{},urgent,True,"The urgency of the command suggests an immediate action, but the context of locking the door could imply varying levels of importance depending on situational context.",0.7
+11f7f3d4,lock the front door,smart_home,3,smart_home,,"[{'text': 'front door', 'type': 'LOCATION', 'start': 12, 'end': 21}]",{},polite,False,,0.95
+65d92f1b,"hey, can you turn it down a bit?",smart_home,1,smart_home,,[],{},polite,False,,1.0
+65d92f1b,"hey, can you turn it down a bit?",smart_home,2,music,smart_home,[],{'ACTION': 'turn down'},polite,True,The intent could relate to both music volume control and smart home device adjustments.,0.6
+65d92f1b,"hey, can you turn it down a bit?",smart_home,3,music,,[],{},polite,False,,0.9
+ef029cb7,play some rain sounds,smart_home,1,music,,[],{},neutral,False,,1.0
+ef029cb7,play some rain sounds,smart_home,2,shopping,,"[{'text': 'rain sounds', 'type': 'ITEM', 'start': 5, 'end': 15}]",{},casual,True,"The request could also imply a desire for a smart home device to play ambient sounds, leading to potential overlap with smart_home intent.",0.42
+ef029cb7,play some rain sounds,smart_home,3,music,,"[{'text': 'rain sounds', 'type': 'GENRE', 'start': 5, 'end': 15}]",{},casual,False,,0.9
+28a9f591,do that thing again,smart_home,1,general_knowledge,,[],{},neutral,False,,1.0
+28a9f591,do that thing again,smart_home,2,general_knowledge,,[],{},casual,True,The phrase 'do that thing again' is vague and could refer to multiple actions across different contexts.,0.6
+28a9f591,do that thing again,smart_home,3,general_knowledge,,[],{},casual,True,"The phrase 'do that thing again' lacks specificity, making it unclear what the user is referring to.",0.5
+87f907bf,make it cozy in here,smart_home,1,smart_home,,[],{},neutral,False,,1.0
+87f907bf,make it cozy in here,smart_home,2,smart_home,,[],{'slot_name': 'cozy'},casual,True,"The term 'cozy' could imply various adjustments in temperature, lighting, or ambiance, making the intent somewhat unclear.",0.6
+87f907bf,make it cozy in here,smart_home,3,smart_home,,[],{'slot_name': 'cozy'},polite,False,,0.9
+aaaf3013,start the vacuum and also check my grocery list,smart_home,1,smart_home,shopping,[],{},neutral,False,,1.0
+aaaf3013,start the vacuum and also check my grocery list,smart_home,2,smart_home,shopping,"[{'text': 'vacuum', 'type': 'DEVICE', 'start': 10, 'end': 16}, {'text': 'grocery list', 'type': 'ITEM', 'start': 27, 'end': 40}]",{'action': 'start'},casual,True,"The utterance combines actions related to smart home control and shopping, making it unclear which intent is prioritized.",0.6
+aaaf3013,start the vacuum and also check my grocery list,smart_home,3,shopping,smart_home,"[{'text': 'vacuum', 'type': 'DEVICE', 'start': 11, 'end': 17}, {'text': 'grocery list', 'type': 'ITEM', 'start': 28, 'end': 41}]",{},casual,False,,0.65
+792a1688,what's the weather tomorrow?,smart_home,1,weather,,"[{'text': 'tomorrow', 'type': 'DATE', 'start': 15, 'end': 23}]",{},neutral,False,,1.0
+792a1688,what's the weather tomorrow?,smart_home,2,general_knowledge,,"[{'text': 'tomorrow', 'type': 'DATE', 'start': 17, 'end': 25}]",{},frustrated,True,"The utterance could also be interpreted as a general inquiry about the weather, which may suggest a mix of intents.",0.48
+792a1688,what's the weather tomorrow?,smart_home,3,weather,,"[{'text': 'tomorrow', 'type': 'DATE', 'start': 15, 'end': 23}]",{},polite,False,,0.9
+c1bde9ee,set a tamer for five minutes,smart_home,1,timer_alarm,,"[{'text': 'five minutes', 'type': 'DURATION', 'start': 10, 'end': 21}]",{'duration': 'five minutes'},neutral,False,,1.0
+c1bde9ee,set a tamer for five minutes,smart_home,2,timer_alarm,,"[{'text': 'tamer', 'type': 'ITEM', 'start': 5, 'end': 10}, {'text': 'five minutes', 'type': 'DURATION', 'start': 12, 'end': 24}]",{'DURATION': 'five minutes'},urgent,True,"The term 'tamer' may be a typo for 'timer', causing uncertainty in intent recognition.",0.6
+c1bde9ee,set a tamer for five minutes,smart_home,3,timer_alarm,,"[{'text': 'five minutes', 'type': 'DURATION', 'start': 10, 'end': 21}]",{'duration': 'five minutes'},polite,False,,0.9
+44c29edb,P,music,1,general_knowledge,,[],{},neutral,False,,0.9
+44c29edb,P,music,2,general_knowledge,,[],{},neutral,True,The utterance 'P' is unclear and could refer to various concepts in different contexts.,0.6
+44c29edb,P,music,3,general_knowledge,,[],{},neutral,True,The utterance 'P' does not provide clear context or intent.,0.1
+2db95e8e,l,music,1,general_knowledge,,[],{},neutral,False,,0.9
+2db95e8e,l,music,2,music,,[],{},casual,True,Single character 'l' could refer to various intents depending on context.,0.53
+2db95e8e,l,music,3,general_knowledge,,[],{},neutral,True,The utterance 'l' is too vague to determine a clear intent.,0.1
+0cc175b9,a,music,1,general_knowledge,,[],{},neutral,False,,1.0
+0cc175b9,a,music,2,general_knowledge,,[],{},neutral,True,"The utterance 'a' lacks context, making it difficult to determine its intent.",0.6
+0cc175b9,a,music,3,general_knowledge,,[],{},neutral,True,The utterance 'a' is too vague to determine a clear user intent.,0.1
+41529076,y,music,1,general_knowledge,,[],{},neutral,False,,1.0
+41529076,y,music,2,shopping,,[],{},neutral,True,The single letter 'y' could signify several things or be context-dependent.,0.34
+41529076,y,music,3,general_knowledge,,[],{},neutral,True,The utterance 'y' is too vague to determine a clear intent.,0.1
+7215ee9c, ,music,1,general_knowledge,,[],{},neutral,False,,1.0
+7215ee9c, ,music,2,smart_home,,[],{},neutral,True,"The utterance is empty, making it unclear what the user intends.",0.33
+7215ee9c, ,music,3,general_knowledge,,[],{},neutral,True,"The utterance is empty, making it unclear what the user wants.",0.0
+03c7c0ac,s,music,1,general_knowledge,,[],{},neutral,False,,0.9
+03c7c0ac,s,music,2,smart_home,,[],{},casual,True,The utterance 's' is too short and does not provide clear context for determining intent or extracting entities.,0.31
+03c7c0ac,s,music,3,general_knowledge,,[],{},neutral,False,,0.1
+d9567975,o,music,1,general_knowledge,,[],{},neutral,False,,0.9
+d9567975,o,music,2,shopping,,[],{},casual,True,The utterance 'o' is very vague and could imply many different things depending on context.,0.53
+d9567975,o,music,3,general_knowledge,,[],{},neutral,True,The utterance 'o' is too vague to determine intent clearly.,0.1
+6f8f5771,m,music,1,general_knowledge,,[],{},neutral,False,,0.8
+6f8f5771,m,music,2,general_knowledge,,[],{},neutral,True,"The utterance is too short and lacks context, making it unclear what the user intends.",0.6
+6f8f5771,m,music,3,general_knowledge,,[],{},neutral,False,,0.1
+e1671797,e,music,1,general_knowledge,,[],{},neutral,False,,0.8
+e1671797,e,music,2,weather,,[],{},neutral,True,The utterance 'e' is too vague and could refer to multiple contexts or intents.,0.44
+e1671797,e,music,3,general_knowledge,,[],{},neutral,False,,0.5
+7215ee9c, ,music,1,general_knowledge,,[],{},neutral,False,,1.0
+7215ee9c, ,music,2,,,[],{},neutral,True,"The utterance is empty, leading to uncertainty about intent.",0.5
+7215ee9c, ,music,3,,,[],{},neutral,False,,0.0
+0bcf65c7,Set a timer for 10 minutes,timer_alarm,1,timer_alarm,,"[{'text': '10 minutes', 'type': 'DURATION', 'start': 12, 'end': 22}]",{'duration': '10 minutes'},neutral,False,,1.0
+0bcf65c7,Set a timer for 10 minutes,timer_alarm,2,timer_alarm,,"[{'text': '10 minutes', 'type': 'DURATION', 'start': 12, 'end': 22}]",{'duration': '10 minutes'},urgent,False,,0.7
+0bcf65c7,Set a timer for 10 minutes,timer_alarm,3,timer_alarm,,"[{'text': '10 minutes', 'type': 'DURATION', 'start': 12, 'end': 22}]",{'duration': '10 minutes'},polite,False,,0.95
+f4412771,Cancel my alarm for tomorrow morning,timer_alarm,1,timer_alarm,,"[{'text': 'tomorrow morning', 'type': 'TIME', 'start': 15, 'end': 30}]",{},neutral,False,,1.0
+f4412771,Cancel my alarm for tomorrow morning,timer_alarm,2,timer_alarm,,"[{'text': 'alarm', 'type': 'ITEM', 'start': 0, 'end': 5}, {'text': 'tomorrow morning', 'type': 'TIME', 'start': 16, 'end': 32}]",{'action': 'cancel'},urgent,True,"The intent could also be interpreted as general knowledge about alarms, but is primarily about managing an alarm.",0.7
+f4412771,Cancel my alarm for tomorrow morning,timer_alarm,3,timer_alarm,,"[{'text': 'tomorrow morning', 'type': 'TIME', 'start': 13, 'end': 28}]",{'ACTION': 'Cancel'},polite,False,,1.0
+762d0e45,Snooze my alarm for five more minutes,timer_alarm,1,timer_alarm,,"[{'text': 'five more minutes', 'type': 'DURATION', 'start': 17, 'end': 34}]",{},neutral,False,,1.0
+762d0e45,Snooze my alarm for five more minutes,timer_alarm,2,timer_alarm,,"[{'text': 'five more minutes', 'type': 'DURATION', 'start': 17, 'end': 34}]",{'DEVICE': None},urgent,True,The phrase could also imply a casual request rather than a strict command.,0.7
+762d0e45,Snooze my alarm for five more minutes,timer_alarm,3,timer_alarm,,"[{'text': 'five', 'type': 'NUMBER', 'start': 15, 'end': 19}, {'text': 'more minutes', 'type': 'DURATION', 'start': 20, 'end': 32}]",{'duration': 'five more minutes'},polite,False,,0.95
+b25d568d,Check how much time is left on my timer,timer_alarm,1,timer_alarm,,[],{},neutral,False,,1.0
+b25d568d,Check how much time is left on my timer,timer_alarm,2,timer_alarm,,"[{'text': 'timer', 'type': 'DEVICE', 'start': 17, 'end': 22}]",{},casual,True,The phrase 'how much time is left' could imply different interpretations of urgency or the type of timer.,0.7
+b25d568d,Check how much time is left on my timer,timer_alarm,3,timer_alarm,,[],{},neutral,False,,0.9
+dae94065,Play some chill music and set a timer for 15 minutes,timer_alarm,1,music,timer_alarm,"[{'text': '15 minutes', 'type': 'DURATION', 'start': 21, 'end': 33}]",{'genre': 'chill'},neutral,False,,1.0
+dae94065,Play some chill music and set a timer for 15 minutes,timer_alarm,2,music,timer_alarm,"[{'text': 'chill music', 'type': 'GENRE', 'start': 5, 'end': 15}, {'text': '15 minutes', 'type': 'DURATION', 'start': 25, 'end': 37}]",{'DURATION': '15 minutes'},casual,True,The utterance contains multiple requests which may lead to uncertainty in intent prioritization.,0.6
+dae94065,Play some chill music and set a timer for 15 minutes,timer_alarm,3,music,timer_alarm,"[{'text': 'chill music', 'type': 'GENRE', 'start': 10, 'end': 20}, {'text': '15 minutes', 'type': 'DURATION', 'start': 31, 'end': 43}]",{'timer_duration': '15 minutes'},casual,False,,0.95
+d4a019b4,"The usual for my alarm, please",timer_alarm,1,timer_alarm,,[],{},neutral,False,,1.0
+d4a019b4,"The usual for my alarm, please",timer_alarm,2,timer_alarm,,[],{'alarm': 'usual'},casual,True,The term 'usual' is vague and could refer to different settings or times for the alarm.,0.65
+d4a019b4,"The usual for my alarm, please",timer_alarm,3,timer_alarm,,[],{},polite,False,,0.9
+48570959,"Yo, turn it up a bit",timer_alarm,1,music,,[],{},casual,False,,1.0
+48570959,"Yo, turn it up a bit",timer_alarm,2,general_knowledge,smart_home,"[{'text': 'it', 'type': 'DEVICE', 'start': 4, 'end': 6}]",{'volume_change': 'up a bit'},casual,True,The request could refer to both smart home controls and music volume.,0.44
+48570959,"Yo, turn it up a bit",timer_alarm,3,music,,[],"{'slot_name': 'volume', 'slot_value': 'a bit'}",casual,False,,0.9
+15237b06,"Set it to 30 minutes, no wait, make it 25",timer_alarm,1,timer_alarm,,"[{'text': '30 minutes', 'type': 'DURATION', 'start': 10, 'end': 21}, {'text': '25', 'type': 'DURATION', 'start': 30, 'end': 32}]",{'duration': '25'},neutral,False,,0.9
+15237b06,"Set it to 30 minutes, no wait, make it 25",timer_alarm,2,music,,"[{'text': '30 minutes', 'type': 'DURATION', 'start': 10, 'end': 21}, {'text': '25', 'type': 'NUMBER', 'start': 32, 'end': 34}]",{'duration': '25 minutes'},urgent,True,"The user changes the duration from 30 to 25 minutes, which can imply uncertainty about initial intent.",0.43
+15237b06,"Set it to 30 minutes, no wait, make it 25",timer_alarm,3,timer_alarm,,"[{'text': '30 minutes', 'type': 'DURATION', 'start': 10, 'end': 21}, {'text': '25', 'type': 'NUMBER', 'start': 27, 'end': 29}]",{'duration': '25 minutes'},polite,False,,0.9
+7867acfc,What's it looking like for my reminders today?,timer_alarm,1,general_knowledge,,[],{},neutral,False,,1.0
+7867acfc,What's it looking like for my reminders today?,timer_alarm,2,general_knowledge,,"[{'text': 'reminders', 'type': 'ITEM', 'start': 10, 'end': 18}, {'text': 'today', 'type': 'DATE', 'start': 26, 'end': 31}]",{},casual,True,"The intent could relate to asking for a general update on reminders, but could also imply a request for specific reminder details.",0.65
+7867acfc,What's it looking like for my reminders today?,timer_alarm,3,general_knowledge,,[],{},polite,False,,0.8
+10c601f6,"Play the Beatles, no wait, how about some rain sounds?",timer_alarm,1,music,,"[{'text': 'the Beatles', 'type': 'ARTIST', 'start': 10, 'end': 20}]",{},neutral,False,,1.0
+10c601f6,"Play the Beatles, no wait, how about some rain sounds?",timer_alarm,2,music,weather,"[{'text': 'the Beatles', 'type': 'ARTIST', 'start': 9, 'end': 20}, {'text': 'rain sounds', 'type': 'ITEM', 'start': 30, 'end': 41}]",{},casual,True,"The user switches from a specific music request to a general sound request, creating uncertainty in intent.",0.6
+10c601f6,"Play the Beatles, no wait, how about some rain sounds?",timer_alarm,3,music,general_knowledge,"[{'text': 'the Beatles', 'type': 'ARTIST', 'start': 10, 'end': 20}, {'text': 'rain sounds', 'type': 'GENRE', 'start': 31, 'end': 42}]",{},casual,False,,0.9
+967d9c63,What's the weather like today?,weather,1,weather,,"[{'text': 'today', 'type': 'DATE', 'start': 16, 'end': 21}]",{},neutral,False,,1.0
+967d9c63,What's the weather like today?,weather,2,weather,,"[{'text': 'today', 'type': 'DATE', 'start': 14, 'end': 19}]",{},casual,False,,0.7
+967d9c63,What's the weather like today?,weather,3,weather,,[],{},polite,False,,0.9
+aa11db29,Can you give me the weekly forecast?,weather,1,weather,,[],{'slot_name': 'weekly_forecast'},neutral,False,,1.0
+aa11db29,Can you give me the weekly forecast?,weather,2,weather,,"[{'text': 'weekly', 'type': 'DURATION', 'start': 10, 'end': 16}, {'text': 'forecast', 'type': 'ITEM', 'start': 17, 'end': 24}]",{'time': 'weekly'},polite,False,,0.7
+aa11db29,Can you give me the weekly forecast?,weather,3,weather,,[],{},polite,False,,0.9
+22719570,Is it going to rain this weekend?,weather,1,weather,,"[{'text': 'this weekend', 'type': 'TIME', 'start': 16, 'end': 26}]",{},neutral,False,,1.0
+22719570,Is it going to rain this weekend?,weather,2,weather,,"[{'text': 'this weekend', 'type': 'DURATION', 'start': 12, 'end': 23}]",{},casual,True,"The phrase 'this weekend' could refer to different weekends depending on current context, and it's not clear if the user is asking about a specific location.",0.7
+22719570,Is it going to rain this weekend?,weather,3,weather,,"[{'text': 'this weekend', 'type': 'TIME', 'start': 18, 'end': 29}]",{},polite,False,,0.95
+a6c00489,"Yo, what's it looking like out there?",weather,1,weather,,[],{},casual,False,,1.0
+a6c00489,"Yo, what's it looking like out there?",weather,2,shopping,,[],{},casual,True,"The phrase 'what's it looking like out there?' could refer to different contexts (e.g., weather, traffic), but the weather context seems more likely.",0.4
+a6c00489,"Yo, what's it looking like out there?",weather,3,weather,,[],{},casual,False,,0.9
+95ad5d71,"Set it to 72...no, wait, I meant the thermostat!",weather,1,smart_home,,"[{'text': '72', 'type': 'TEMPERATURE', 'start': 10, 'end': 12}, {'text': 'thermostat', 'type': 'DEVICE', 'start': 24, 'end': 34}]",{'temperature': '72'},neutral,False,,1.0
+95ad5d71,"Set it to 72...no, wait, I meant the thermostat!",weather,2,general_knowledge,,"[{'text': '72', 'type': 'TEMPERATURE', 'start': 10, 'end': 12}, {'text': 'thermostat', 'type': 'DEVICE', 'start': 30, 'end': 39}]","{'temperature': '72', 'device': 'thermostat'}",casual,True,"The initial command could refer to other devices or actions, and the speaker's modification introduces uncertainty.",0.49
+95ad5d71,"Set it to 72...no, wait, I meant the thermostat!",weather,3,smart_home,,"[{'text': '72', 'type': 'TEMPERATURE', 'start': 10, 'end': 12}]",{'DEVICE': 'thermostat'},casual,False,,0.9
+75a0f3e2,Turn off the lights and tell me what the weather is tomorrow,weather,1,smart_home,weather,[],{'TIME': 'tomorrow'},neutral,False,,1.0
+75a0f3e2,Turn off the lights and tell me what the weather is tomorrow,weather,2,smart_home,weather,"[{'text': 'the lights', 'type': 'DEVICE', 'start': 10, 'end': 20}, {'text': 'the weather', 'type': 'GENERAL_KNOWLEDGE', 'start': 30, 'end': 41}, {'text': 'tomorrow', 'type': 'DATE', 'start': 44, 'end': 52}]","{'ACTION': 'Turn off', 'TIME': 'tomorrow'}",casual,True,The utterance contains multiple commands that could be interpreted differently based on context.,0.7
+75a0f3e2,Turn off the lights and tell me what the weather is tomorrow,weather,3,smart_home,weather,[],{},polite,False,,0.9
+e14ae075,"I need a rain check on my plans, what's the forecast?",weather,1,weather,,[],{},neutral,False,,0.9
+e14ae075,"I need a rain check on my plans, what's the forecast?",weather,2,weather,,"[{'text': 'rain check', 'type': 'ITEM', 'start': 7, 'end': 16}, {'text': 'plans', 'type': 'ITEM', 'start': 20, 'end': 25}, {'text': 'forecast', 'type': 'GENERAL', 'start': 34, 'end': 41}]",{},casual,True,"The phrase 'rain check' may imply a need for a reschedule, and the user is also asking for the weather forecast, leading to uncertainty in main intent.",0.7
+e14ae075,"I need a rain check on my plans, what's the forecast?",weather,3,weather,,[],{},polite,False,,0.9
+18201697,"I'm cold, can you make it warmer?",weather,1,smart_home,,"[{'text': 'warmer', 'type': 'TEMPERATURE', 'start': 19, 'end': 25}]",{},neutral,False,,1.0
+18201697,"I'm cold, can you make it warmer?",weather,2,smart_home,,"[{'text': 'cold', 'type': 'TEMPERATURE', 'start': 5, 'end': 9}, {'text': 'warmer', 'type': 'TEMPERATURE', 'start': 21, 'end': 27}]",{},casual,True,"The request could be interpreted in various ways depending on the context (e.g., if it's a thermostat command or a general comment), leading to ambiguity.",0.7
+18201697,"I'm cold, can you make it warmer?",weather,3,smart_home,,"[{'text': 'warmer', 'type': 'TEMPERATURE', 'start': 17, 'end': 23}]",{},polite,False,,0.9
+4f95997c,Check my list for tomorrow and the weather while you're at it,weather,1,general_knowledge,weather,[],{},neutral,False,,1.0
+4f95997c,Check my list for tomorrow and the weather while you're at it,weather,2,smart_home,general_knowledge,"[{'text': 'list', 'type': 'ITEM', 'start': 10, 'end': 14}, {'text': 'tomorrow', 'type': 'DATE', 'start': 18, 'end': 26}, {'text': 'weather', 'type': 'ITEM', 'start': 30, 'end': 36}]",{'date': 'tomorrow'},frustrated,True,"Multiple intents present (weather and checking a list), unclear which is primary.",0.39
+4f95997c,Check my list for tomorrow and the weather while you're at it,weather,3,shopping,weather,"[{'text': 'tomorrow', 'type': 'DATE', 'start': 20, 'end': 27}]",{},polite,False,,0.85
+3b973f6c,"Play rain sounds, but also, what's the temperature outside?",weather,1,music,weather,[],{'slot_name': 'rain sounds'},neutral,False,,1.0
+3b973f6c,"Play rain sounds, but also, what's the temperature outside?",weather,2,music,weather,"[{'text': 'rain sounds', 'type': 'ITEM', 'start': 5, 'end': 15}, {'text': 'temperature', 'type': 'TEMPERATURE', 'start': 20, 'end': 30}]",{'location': 'outside'},casual,True,The utterance contains two distinct requests that could lead to uncertainty about prioritization.,0.7
+3b973f6c,"Play rain sounds, but also, what's the temperature outside?",weather,3,music,weather,[],{},casual,False,,0.9
+1244a037,Add milk and eggs to my shopping cart,shopping,1,shopping,,"[{'text': 'milk', 'type': 'ITEM', 'start': 5, 'end': 9}, {'text': 'eggs', 'type': 'ITEM', 'start': 14, 'end': 18}]",{},neutral,False,,1.0
+1244a037,Add milk and eggs to my shopping cart,shopping,2,general_knowledge,,"[{'text': 'milk', 'type': 'ITEM', 'start': 4, 'end': 8}, {'text': 'eggs', 'type': 'ITEM', 'start': 13, 'end': 17}, {'text': 'shopping cart', 'type': 'ITEM', 'start': 21, 'end': 34}]",{},urgent,True,"The intent could relate to adding items in various contexts, but shopping is the most relevant here.",0.39
+1244a037,Add milk and eggs to my shopping cart,shopping,3,shopping,,"[{'text': 'milk', 'type': 'ITEM', 'start': 5, 'end': 9}, {'text': 'eggs', 'type': 'ITEM', 'start': 14, 'end': 18}]",{},polite,False,,0.9
+78b1dee3,Reorder my usual snacks,shopping,1,shopping,,"[{'text': 'snacks', 'type': 'ITEM', 'start': 10, 'end': 15}]",{},neutral,False,,1.0
+78b1dee3,Reorder my usual snacks,shopping,2,shopping,,"[{'text': 'snacks', 'type': 'ITEM', 'start': 16, 'end': 21}]",{},casual,True,"The phrase 'my usual snacks' could imply a specific type of snacks or just a general category, leading to uncertainty about the exact items to reorder.",0.6
+78b1dee3,Reorder my usual snacks,shopping,3,shopping,,"[{'text': 'snacks', 'type': 'ITEM', 'start': 10, 'end': 15}]",{},polite,False,,0.9
+d07392f2,What’s the status of my last order?,shopping,1,shopping,,[],{},neutral,False,,1.0
+d07392f2,What’s the status of my last order?,shopping,2,smart_home,,"[{'text': 'my last order', 'type': 'ITEM', 'start': 14, 'end': 27}]",{},casual,True,"The phrase 'last order' could refer to different types of orders (e.g., groceries, online shopping), and the intent could also be interpreted in different contexts.",0.41
+d07392f2,What’s the status of my last order?,shopping,3,shopping,,[],{},polite,False,,0.9
+d181c19c,Find me some deals on running shoes,shopping,1,shopping,,"[{'text': 'running shoes', 'type': 'ITEM', 'start': 15, 'end': 27}]",{},neutral,False,,1.0
+d181c19c,Find me some deals on running shoes,shopping,2,shopping,,"[{'text': 'deals', 'type': 'ITEM', 'start': 0, 'end': 5}, {'text': 'running shoes', 'type': 'ITEM', 'start': 11, 'end': 23}]",{},casual,True,"The request could imply a specific type of deal or just general deals, leading to uncertainty.",0.7
+d181c19c,Find me some deals on running shoes,shopping,3,shopping,,"[{'text': 'running shoes', 'type': 'ITEM', 'start': 13, 'end': 25}]",{},polite,False,,0.9
+f39f40c2,Check my list,shopping,1,shopping,,[],{},neutral,False,,1.0
+f39f40c2,Check my list,shopping,2,shopping,,"[{'text': 'my list', 'type': 'ITEM', 'start': 0, 'end': 8}]",{},urgent,True,"The term 'list' could refer to various types of lists, such as a shopping list or a music playlist.",0.6
+f39f40c2,Check my list,shopping,3,shopping,,[],{},polite,False,,0.9
+33707a1a,"Hey, can you get that thing again?",shopping,1,general_knowledge,,[],{},neutral,False,,0.8
+33707a1a,"Hey, can you get that thing again?",shopping,2,general_knowledge,,"[{'text': 'that thing', 'type': 'ITEM', 'start': 12, 'end': 22}]",{},casual,True,"The phrase 'that thing' is vague and could refer to various items, making it unclear what is being requested.",0.6
+33707a1a,"Hey, can you get that thing again?",shopping,3,general_knowledge,,[],{},casual,False,,0.7
+fd3b114f,Turn off the lights and add some bread to my cart,shopping,1,smart_home,shopping,"[{'text': 'lights', 'type': 'DEVICE', 'start': 10, 'end': 15}, {'text': 'bread', 'type': 'ITEM', 'start': 27, 'end': 32}]",{},neutral,False,,1.0
+fd3b114f,Turn off the lights and add some bread to my cart,shopping,2,smart_home,shopping,"[{'text': 'lights', 'type': 'DEVICE', 'start': 10, 'end': 15}, {'text': 'bread', 'type': 'ITEM', 'start': 25, 'end': 30}, {'text': 'cart', 'type': 'ENTITY_TYPE', 'start': 31, 'end': 35}]","{'DEVICE': 'lights', 'ITEM': 'bread'}",urgent,True,Combines commands related to different intents that may lead to confusion on priority.,0.6
+fd3b114f,Turn off the lights and add some bread to my cart,shopping,3,smart_home,shopping,"[{'text': 'lights', 'type': 'DEVICE', 'start': 14, 'end': 19}, {'text': 'bread', 'type': 'ITEM', 'start': 30, 'end': 35}]",{},polite,False,,0.9
+6c5ca9d3,I'm cold,shopping,1,weather,,"[{'text': 'cold', 'type': 'TEMPERATURE', 'start': 5, 'end': 9}]",{},neutral,False,,1.0
+6c5ca9d3,I'm cold,shopping,2,weather,,"[{'text': 'cold', 'type': 'TEMPERATURE', 'start': 5, 'end': 9}]",{},casual,True,The utterance could imply a desire for temperature control in a smart home setting or simply express discomfort due to cold. The primary context is unclear.,0.6
+6c5ca9d3,I'm cold,shopping,3,smart_home,,"[{'text': 'cold', 'type': 'TEMPERATURE', 'start': 5, 'end': 9}]",{},polite,False,,0.9
+12537d9d,Play be Beatles,shopping,1,music,,"[{'text': 'be Beatles', 'type': 'ARTIST', 'start': 5, 'end': 15}]",{},neutral,False,,1.0
+12537d9d,Play be Beatles,shopping,2,music,,"[{'text': 'the Beatles', 'type': 'ARTIST', 'start': 5, 'end': 14}]",{},casual,True,"The phrase 'Play be Beatles' could be interpreted differently based on context, such as a command versus a request, or the specific intention behind mentioning the artist.",0.7
+12537d9d,Play be Beatles,shopping,3,music,,"[{'text': 'Beatles', 'type': 'ARTIST', 'start': 5, 'end': 12}]",{},casual,False,,0.9
+106bf0bd,"Do the same as yesterday, but with a twist",shopping,1,general_knowledge,,[],{},neutral,False,,0.9
+106bf0bd,"Do the same as yesterday, but with a twist",shopping,2,general_knowledge,,[],{},casual,True,The utterance could pertain to different contexts without clear indication of what action or subject is being referred to as 'the same as yesterday'.,0.6
+106bf0bd,"Do the same as yesterday, but with a twist",shopping,3,music,,[],{},casual,False,,0.8
+c8f4845d,What’s the capital of Australia?,general_knowledge,1,general_knowledge,,"[{'text': 'Australia', 'type': 'LOCATION', 'start': 20, 'end': 28}]",{},neutral,False,,1.0
+c8f4845d,What’s the capital of Australia?,general_knowledge,2,general_knowledge,,"[{'text': 'Australia', 'type': 'LOCATION', 'start': 20, 'end': 27}]",{},neutral,False,,0.7
+c8f4845d,What’s the capital of Australia?,general_knowledge,3,general_knowledge,,"[{'text': 'Australia', 'type': 'LOCATION', 'start': 16, 'end': 23}]",{},polite,False,,0.9
+7783dda5,Define photosynthesis.,general_knowledge,1,general_knowledge,,[],{},neutral,False,,1.0
+7783dda5,Define photosynthesis.,general_knowledge,2,weather,,[],{},neutral,True,"The request could imply seeking a definition in varying contexts, making it less clear.",0.4
+7783dda5,Define photosynthesis.,general_knowledge,3,general_knowledge,,[],{},polite,False,,0.9
+ef2a5705,How do I change a flat tire?,general_knowledge,1,general_knowledge,,[],{},neutral,False,,1.0
+ef2a5705,How do I change a flat tire?,general_knowledge,2,general_knowledge,,[],{},neutral,True,"The intent could also be interpreted as a practical or instructional request, making it slightly ambiguous regarding its primary intent.",0.6
+ef2a5705,How do I change a flat tire?,general_knowledge,3,general_knowledge,,[],{},neutral,False,,0.9
+43d5c25b,What’s 15% of 250?,general_knowledge,1,general_knowledge,,"[{'text': '15', 'type': 'NUMBER', 'start': 3, 'end': 5}, {'text': '250', 'type': 'NUMBER', 'start': 10, 'end': 13}]",{},neutral,False,,1.0
+43d5c25b,What’s 15% of 250?,general_knowledge,2,smart_home,,"[{'text': '15', 'type': 'NUMBER', 'start': 6, 'end': 8}, {'text': '250', 'type': 'NUMBER', 'start': 12, 'end': 15}]",{},neutral,True,The request could relate to a calculation or a shopping context; unclear intent.,0.36
+43d5c25b,What’s 15% of 250?,general_knowledge,3,general_knowledge,,"[{'text': '15%', 'type': 'NUMBER', 'start': 0, 'end': 3}, {'text': '250', 'type': 'NUMBER', 'start': 10, 'end': 13}]",{},polite,False,,0.9
+ed536827,"Play rain sounds, like the calming ones.",general_knowledge,1,music,,[],{},neutral,False,,1.0
+ed536827,"Play rain sounds, like the calming ones.",general_knowledge,2,music,,"[{'text': 'rain sounds', 'type': 'ITEM', 'start': 5, 'end': 16}, {'text': 'calming ones', 'type': 'ITEM', 'start': 18, 'end': 29}]",{},casual,True,"The specific type of 'rain sounds' and what constitutes 'calming' could vary, leading to uncertainty in how to proceed.",0.7
+ed536827,"Play rain sounds, like the calming ones.",general_knowledge,3,music,,"[{'text': 'rain sounds', 'type': 'GENRE', 'start': 5, 'end': 15}]",{},polite,False,,0.9
+8a797050,"Turn it up a notch, please.",general_knowledge,1,music,,[],{},polite,False,,1.0
+8a797050,"Turn it up a notch, please.",general_knowledge,2,music,smart_home,[],"{'ACTION': 'turn up', 'NUMBER': 'a notch'}",polite,True,The phrase could refer to increasing volume for music or adjusting settings in a smart home context.,0.7
+8a797050,"Turn it up a notch, please.",general_knowledge,3,music,,[],{},polite,False,,0.9
+cc641dd6,"Set it to 72 for now, I think.",general_knowledge,1,smart_home,,"[{'text': '72', 'type': 'TEMPERATURE', 'start': 10, 'end': 12}]",{'temperature': 72},neutral,False,,1.0
+cc641dd6,"Set it to 72 for now, I think.",general_knowledge,2,smart_home,,"[{'text': '72', 'type': 'TEMPERATURE', 'start': 12, 'end': 14}]",{'temperature': '72'},casual,True,"The phrase 'for now, I think' introduces uncertainty about whether the temperature should be set permanently or temporarily.",0.7
+cc641dd6,"Set it to 72 for now, I think.",general_knowledge,3,smart_home,,"[{'text': '72', 'type': 'TEMPERATURE', 'start': 10, 'end': 12}]",{'temperature': 72},polite,False,,0.9
+ee7284b6,"Can you check my list... you know, the one for groceries?",general_knowledge,1,shopping,,[],{},neutral,False,,0.9
+ee7284b6,"Can you check my list... you know, the one for groceries?",general_knowledge,2,smart_home,,"[{'text': 'my list', 'type': 'ITEM', 'start': 12, 'end': 19}, {'text': 'groceries', 'type': 'ITEM', 'start': 31, 'end': 40}]",{},casual,True,The phrase 'the one for groceries' is vague and could refer to different lists or contexts.,0.42
+ee7284b6,"Can you check my list... you know, the one for groceries?",general_knowledge,3,shopping,,[],{},polite,False,,0.9
+5c5a913f,"Yo, bump that track I love, and also what's the weather looking like later?",general_knowledge,1,music,weather,[],{'track': 'that track I love'},casual,False,,1.0
+5c5a913f,"Yo, bump that track I love, and also what's the weather looking like later?",general_knowledge,2,music,weather,"[{'text': 'that track I love', 'type': 'SONG', 'start': 9, 'end': 25}, {'text': 'weather', 'type': 'ITEM', 'start': 34, 'end': 40}]",{'TIME': 'later'},casual,True,"The user combines music and weather requests, making it unclear which is the primary intent.",0.6
+5c5a913f,"Yo, bump that track I love, and also what's the weather looking like later?",general_knowledge,3,music,weather,[],{},casual,False,,0.9
+c525139a,"Play the Beatles... no wait, I meant to say play some lo-fi beats.",general_knowledge,1,music,,"[{'text': 'the Beatles', 'type': 'ARTIST', 'start': 10, 'end': 20}, {'text': 'lo-fi beats', 'type': 'GENRE', 'start': 38, 'end': 50}]",{},neutral,False,,0.9
+c525139a,"Play the Beatles... no wait, I meant to say play some lo-fi beats.",general_knowledge,2,timer_alarm,,"[{'text': 'The Beatles', 'type': 'ARTIST', 'start': 5, 'end': 12}, {'text': 'lo-fi beats', 'type': 'GENRE', 'start': 36, 'end': 48}]",{'action': 'play'},casual,True,The user changes their request from one type of music to another.,0.4
+c525139a,"Play the Beatles... no wait, I meant to say play some lo-fi beats.",general_knowledge,3,music,,"[{'text': 'lo-fi beats', 'type': 'GENRE', 'start': 22, 'end': 34}]",{},casual,False,,0.9

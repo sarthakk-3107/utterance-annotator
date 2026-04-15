@@ -1,0 +1,3547 @@
+[
+  {
+    "utterance_id": "ec7e6fce",
+    "utterance": "turn off the living room lights",
+    "source_domain": "smart_home",
+    "annotator_id": 1,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "living room lights",
+        "type": "DEVICE",
+        "start": 10,
+        "end": 27
+      },
+      {
+        "text": "living room",
+        "type": "LOCATION",
+        "start": 10,
+        "end": 22
+      }
+    ],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "ec7e6fce",
+    "utterance": "turn off the living room lights",
+    "source_domain": "smart_home",
+    "annotator_id": 2,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "living room",
+        "type": "LOCATION",
+        "start": 12,
+        "end": 23
+      },
+      {
+        "text": "lights",
+        "type": "DEVICE",
+        "start": 24,
+        "end": 29
+      }
+    ],
+    "slots": {
+      "ACTION": "turn off"
+    },
+    "sentiment": "urgent",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.7
+  },
+  {
+    "utterance_id": "ec7e6fce",
+    "utterance": "turn off the living room lights",
+    "source_domain": "smart_home",
+    "annotator_id": 3,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "living room lights",
+        "type": "DEVICE",
+        "start": 13,
+        "end": 30
+      }
+    ],
+    "slots": {
+      "action": "turn off"
+    },
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.95
+  },
+  {
+    "utterance_id": "0779f387",
+    "utterance": "set the thermostat to 72",
+    "source_domain": "smart_home",
+    "annotator_id": 1,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "72",
+        "type": "TEMPERATURE",
+        "start": 17,
+        "end": 19
+      }
+    ],
+    "slots": {
+      "temperature": "72"
+    },
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "0779f387",
+    "utterance": "set the thermostat to 72",
+    "source_domain": "smart_home",
+    "annotator_id": 2,
+    "primary_intent": "shopping",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "thermostat",
+        "type": "DEVICE",
+        "start": 13,
+        "end": 22
+      },
+      {
+        "text": "72",
+        "type": "TEMPERATURE",
+        "start": 26,
+        "end": 28
+      }
+    ],
+    "slots": {
+      "temperature": "72"
+    },
+    "sentiment": "urgent",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.35
+  },
+  {
+    "utterance_id": "0779f387",
+    "utterance": "set the thermostat to 72",
+    "source_domain": "smart_home",
+    "annotator_id": 3,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "72",
+        "type": "TEMPERATURE",
+        "start": 17,
+        "end": 19
+      }
+    ],
+    "slots": {
+      "temperature": "72"
+    },
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.95
+  },
+  {
+    "utterance_id": "11f7f3d4",
+    "utterance": "lock the front door",
+    "source_domain": "smart_home",
+    "annotator_id": 1,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "front door",
+        "type": "LOCATION",
+        "start": 9,
+        "end": 19
+      }
+    ],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "11f7f3d4",
+    "utterance": "lock the front door",
+    "source_domain": "smart_home",
+    "annotator_id": 2,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "front door",
+        "type": "LOCATION",
+        "start": 5,
+        "end": 14
+      },
+      {
+        "text": "lock",
+        "type": "ACTION",
+        "start": 0,
+        "end": 4
+      }
+    ],
+    "slots": {},
+    "sentiment": "urgent",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The urgency of the command suggests an immediate action, but the context of locking the door could imply varying levels of importance depending on situational context.",
+    "confidence": 0.7
+  },
+  {
+    "utterance_id": "11f7f3d4",
+    "utterance": "lock the front door",
+    "source_domain": "smart_home",
+    "annotator_id": 3,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "front door",
+        "type": "LOCATION",
+        "start": 12,
+        "end": 21
+      }
+    ],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.95
+  },
+  {
+    "utterance_id": "65d92f1b",
+    "utterance": "hey, can you turn it down a bit?",
+    "source_domain": "smart_home",
+    "annotator_id": 1,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "65d92f1b",
+    "utterance": "hey, can you turn it down a bit?",
+    "source_domain": "smart_home",
+    "annotator_id": 2,
+    "primary_intent": "music",
+    "secondary_intent": "smart_home",
+    "entities": [],
+    "slots": {
+      "ACTION": "turn down"
+    },
+    "sentiment": "polite",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The intent could relate to both music volume control and smart home device adjustments.",
+    "confidence": 0.6
+  },
+  {
+    "utterance_id": "65d92f1b",
+    "utterance": "hey, can you turn it down a bit?",
+    "source_domain": "smart_home",
+    "annotator_id": 3,
+    "primary_intent": "music",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "ef029cb7",
+    "utterance": "play some rain sounds",
+    "source_domain": "smart_home",
+    "annotator_id": 1,
+    "primary_intent": "music",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "ef029cb7",
+    "utterance": "play some rain sounds",
+    "source_domain": "smart_home",
+    "annotator_id": 2,
+    "primary_intent": "shopping",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "rain sounds",
+        "type": "ITEM",
+        "start": 5,
+        "end": 15
+      }
+    ],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The request could also imply a desire for a smart home device to play ambient sounds, leading to potential overlap with smart_home intent.",
+    "confidence": 0.42
+  },
+  {
+    "utterance_id": "ef029cb7",
+    "utterance": "play some rain sounds",
+    "source_domain": "smart_home",
+    "annotator_id": 3,
+    "primary_intent": "music",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "rain sounds",
+        "type": "GENRE",
+        "start": 5,
+        "end": 15
+      }
+    ],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "28a9f591",
+    "utterance": "do that thing again",
+    "source_domain": "smart_home",
+    "annotator_id": 1,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "28a9f591",
+    "utterance": "do that thing again",
+    "source_domain": "smart_home",
+    "annotator_id": 2,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The phrase 'do that thing again' is vague and could refer to multiple actions across different contexts.",
+    "confidence": 0.6
+  },
+  {
+    "utterance_id": "28a9f591",
+    "utterance": "do that thing again",
+    "source_domain": "smart_home",
+    "annotator_id": 3,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The phrase 'do that thing again' lacks specificity, making it unclear what the user is referring to.",
+    "confidence": 0.5
+  },
+  {
+    "utterance_id": "87f907bf",
+    "utterance": "make it cozy in here",
+    "source_domain": "smart_home",
+    "annotator_id": 1,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "87f907bf",
+    "utterance": "make it cozy in here",
+    "source_domain": "smart_home",
+    "annotator_id": 2,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {
+      "slot_name": "cozy"
+    },
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The term 'cozy' could imply various adjustments in temperature, lighting, or ambiance, making the intent somewhat unclear.",
+    "confidence": 0.6
+  },
+  {
+    "utterance_id": "87f907bf",
+    "utterance": "make it cozy in here",
+    "source_domain": "smart_home",
+    "annotator_id": 3,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {
+      "slot_name": "cozy"
+    },
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "aaaf3013",
+    "utterance": "start the vacuum and also check my grocery list",
+    "source_domain": "smart_home",
+    "annotator_id": 1,
+    "primary_intent": "smart_home",
+    "secondary_intent": "shopping",
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "aaaf3013",
+    "utterance": "start the vacuum and also check my grocery list",
+    "source_domain": "smart_home",
+    "annotator_id": 2,
+    "primary_intent": "smart_home",
+    "secondary_intent": "shopping",
+    "entities": [
+      {
+        "text": "vacuum",
+        "type": "DEVICE",
+        "start": 10,
+        "end": 16
+      },
+      {
+        "text": "grocery list",
+        "type": "ITEM",
+        "start": 27,
+        "end": 40
+      }
+    ],
+    "slots": {
+      "action": "start"
+    },
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The utterance combines actions related to smart home control and shopping, making it unclear which intent is prioritized.",
+    "confidence": 0.6
+  },
+  {
+    "utterance_id": "aaaf3013",
+    "utterance": "start the vacuum and also check my grocery list",
+    "source_domain": "smart_home",
+    "annotator_id": 3,
+    "primary_intent": "shopping",
+    "secondary_intent": "smart_home",
+    "entities": [
+      {
+        "text": "vacuum",
+        "type": "DEVICE",
+        "start": 11,
+        "end": 17
+      },
+      {
+        "text": "grocery list",
+        "type": "ITEM",
+        "start": 28,
+        "end": 41
+      }
+    ],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.65
+  },
+  {
+    "utterance_id": "792a1688",
+    "utterance": "what's the weather tomorrow?",
+    "source_domain": "smart_home",
+    "annotator_id": 1,
+    "primary_intent": "weather",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "tomorrow",
+        "type": "DATE",
+        "start": 15,
+        "end": 23
+      }
+    ],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "792a1688",
+    "utterance": "what's the weather tomorrow?",
+    "source_domain": "smart_home",
+    "annotator_id": 2,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "tomorrow",
+        "type": "DATE",
+        "start": 17,
+        "end": 25
+      }
+    ],
+    "slots": {},
+    "sentiment": "frustrated",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The utterance could also be interpreted as a general inquiry about the weather, which may suggest a mix of intents.",
+    "confidence": 0.48
+  },
+  {
+    "utterance_id": "792a1688",
+    "utterance": "what's the weather tomorrow?",
+    "source_domain": "smart_home",
+    "annotator_id": 3,
+    "primary_intent": "weather",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "tomorrow",
+        "type": "DATE",
+        "start": 15,
+        "end": 23
+      }
+    ],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "c1bde9ee",
+    "utterance": "set a tamer for five minutes",
+    "source_domain": "smart_home",
+    "annotator_id": 1,
+    "primary_intent": "timer_alarm",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "five minutes",
+        "type": "DURATION",
+        "start": 10,
+        "end": 21
+      }
+    ],
+    "slots": {
+      "duration": "five minutes"
+    },
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "c1bde9ee",
+    "utterance": "set a tamer for five minutes",
+    "source_domain": "smart_home",
+    "annotator_id": 2,
+    "primary_intent": "timer_alarm",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "tamer",
+        "type": "ITEM",
+        "start": 5,
+        "end": 10
+      },
+      {
+        "text": "five minutes",
+        "type": "DURATION",
+        "start": 12,
+        "end": 24
+      }
+    ],
+    "slots": {
+      "DURATION": "five minutes"
+    },
+    "sentiment": "urgent",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The term 'tamer' may be a typo for 'timer', causing uncertainty in intent recognition.",
+    "confidence": 0.6
+  },
+  {
+    "utterance_id": "c1bde9ee",
+    "utterance": "set a tamer for five minutes",
+    "source_domain": "smart_home",
+    "annotator_id": 3,
+    "primary_intent": "timer_alarm",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "five minutes",
+        "type": "DURATION",
+        "start": 10,
+        "end": 21
+      }
+    ],
+    "slots": {
+      "duration": "five minutes"
+    },
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "44c29edb",
+    "utterance": "P",
+    "source_domain": "music",
+    "annotator_id": 1,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "44c29edb",
+    "utterance": "P",
+    "source_domain": "music",
+    "annotator_id": 2,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The utterance 'P' is unclear and could refer to various concepts in different contexts.",
+    "confidence": 0.6
+  },
+  {
+    "utterance_id": "44c29edb",
+    "utterance": "P",
+    "source_domain": "music",
+    "annotator_id": 3,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The utterance 'P' does not provide clear context or intent.",
+    "confidence": 0.1
+  },
+  {
+    "utterance_id": "2db95e8e",
+    "utterance": "l",
+    "source_domain": "music",
+    "annotator_id": 1,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "2db95e8e",
+    "utterance": "l",
+    "source_domain": "music",
+    "annotator_id": 2,
+    "primary_intent": "music",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "Single character 'l' could refer to various intents depending on context.",
+    "confidence": 0.53
+  },
+  {
+    "utterance_id": "2db95e8e",
+    "utterance": "l",
+    "source_domain": "music",
+    "annotator_id": 3,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The utterance 'l' is too vague to determine a clear intent.",
+    "confidence": 0.1
+  },
+  {
+    "utterance_id": "0cc175b9",
+    "utterance": "a",
+    "source_domain": "music",
+    "annotator_id": 1,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "0cc175b9",
+    "utterance": "a",
+    "source_domain": "music",
+    "annotator_id": 2,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The utterance 'a' lacks context, making it difficult to determine its intent.",
+    "confidence": 0.6
+  },
+  {
+    "utterance_id": "0cc175b9",
+    "utterance": "a",
+    "source_domain": "music",
+    "annotator_id": 3,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The utterance 'a' is too vague to determine a clear user intent.",
+    "confidence": 0.1
+  },
+  {
+    "utterance_id": "41529076",
+    "utterance": "y",
+    "source_domain": "music",
+    "annotator_id": 1,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "41529076",
+    "utterance": "y",
+    "source_domain": "music",
+    "annotator_id": 2,
+    "primary_intent": "shopping",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The single letter 'y' could signify several things or be context-dependent.",
+    "confidence": 0.34
+  },
+  {
+    "utterance_id": "41529076",
+    "utterance": "y",
+    "source_domain": "music",
+    "annotator_id": 3,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The utterance 'y' is too vague to determine a clear intent.",
+    "confidence": 0.1
+  },
+  {
+    "utterance_id": "7215ee9c",
+    "utterance": " ",
+    "source_domain": "music",
+    "annotator_id": 1,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "7215ee9c",
+    "utterance": " ",
+    "source_domain": "music",
+    "annotator_id": 2,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The utterance is empty, making it unclear what the user intends.",
+    "confidence": 0.33
+  },
+  {
+    "utterance_id": "7215ee9c",
+    "utterance": " ",
+    "source_domain": "music",
+    "annotator_id": 3,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The utterance is empty, making it unclear what the user wants.",
+    "confidence": 0.0
+  },
+  {
+    "utterance_id": "03c7c0ac",
+    "utterance": "s",
+    "source_domain": "music",
+    "annotator_id": 1,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "03c7c0ac",
+    "utterance": "s",
+    "source_domain": "music",
+    "annotator_id": 2,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The utterance 's' is too short and does not provide clear context for determining intent or extracting entities.",
+    "confidence": 0.31
+  },
+  {
+    "utterance_id": "03c7c0ac",
+    "utterance": "s",
+    "source_domain": "music",
+    "annotator_id": 3,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.1
+  },
+  {
+    "utterance_id": "d9567975",
+    "utterance": "o",
+    "source_domain": "music",
+    "annotator_id": 1,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "d9567975",
+    "utterance": "o",
+    "source_domain": "music",
+    "annotator_id": 2,
+    "primary_intent": "shopping",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The utterance 'o' is very vague and could imply many different things depending on context.",
+    "confidence": 0.53
+  },
+  {
+    "utterance_id": "d9567975",
+    "utterance": "o",
+    "source_domain": "music",
+    "annotator_id": 3,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The utterance 'o' is too vague to determine intent clearly.",
+    "confidence": 0.1
+  },
+  {
+    "utterance_id": "6f8f5771",
+    "utterance": "m",
+    "source_domain": "music",
+    "annotator_id": 1,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.8
+  },
+  {
+    "utterance_id": "6f8f5771",
+    "utterance": "m",
+    "source_domain": "music",
+    "annotator_id": 2,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The utterance is too short and lacks context, making it unclear what the user intends.",
+    "confidence": 0.6
+  },
+  {
+    "utterance_id": "6f8f5771",
+    "utterance": "m",
+    "source_domain": "music",
+    "annotator_id": 3,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.1
+  },
+  {
+    "utterance_id": "e1671797",
+    "utterance": "e",
+    "source_domain": "music",
+    "annotator_id": 1,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.8
+  },
+  {
+    "utterance_id": "e1671797",
+    "utterance": "e",
+    "source_domain": "music",
+    "annotator_id": 2,
+    "primary_intent": "weather",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The utterance 'e' is too vague and could refer to multiple contexts or intents.",
+    "confidence": 0.44
+  },
+  {
+    "utterance_id": "e1671797",
+    "utterance": "e",
+    "source_domain": "music",
+    "annotator_id": 3,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.5
+  },
+  {
+    "utterance_id": "7215ee9c",
+    "utterance": " ",
+    "source_domain": "music",
+    "annotator_id": 1,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "7215ee9c",
+    "utterance": " ",
+    "source_domain": "music",
+    "annotator_id": 2,
+    "primary_intent": null,
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The utterance is empty, leading to uncertainty about intent.",
+    "confidence": 0.5
+  },
+  {
+    "utterance_id": "7215ee9c",
+    "utterance": " ",
+    "source_domain": "music",
+    "annotator_id": 3,
+    "primary_intent": null,
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.0
+  },
+  {
+    "utterance_id": "0bcf65c7",
+    "utterance": "Set a timer for 10 minutes",
+    "source_domain": "timer_alarm",
+    "annotator_id": 1,
+    "primary_intent": "timer_alarm",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "10 minutes",
+        "type": "DURATION",
+        "start": 12,
+        "end": 22
+      }
+    ],
+    "slots": {
+      "duration": "10 minutes"
+    },
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "0bcf65c7",
+    "utterance": "Set a timer for 10 minutes",
+    "source_domain": "timer_alarm",
+    "annotator_id": 2,
+    "primary_intent": "timer_alarm",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "10 minutes",
+        "type": "DURATION",
+        "start": 12,
+        "end": 22
+      }
+    ],
+    "slots": {
+      "duration": "10 minutes"
+    },
+    "sentiment": "urgent",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.7
+  },
+  {
+    "utterance_id": "0bcf65c7",
+    "utterance": "Set a timer for 10 minutes",
+    "source_domain": "timer_alarm",
+    "annotator_id": 3,
+    "primary_intent": "timer_alarm",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "10 minutes",
+        "type": "DURATION",
+        "start": 12,
+        "end": 22
+      }
+    ],
+    "slots": {
+      "duration": "10 minutes"
+    },
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.95
+  },
+  {
+    "utterance_id": "f4412771",
+    "utterance": "Cancel my alarm for tomorrow morning",
+    "source_domain": "timer_alarm",
+    "annotator_id": 1,
+    "primary_intent": "timer_alarm",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "tomorrow morning",
+        "type": "TIME",
+        "start": 15,
+        "end": 30
+      }
+    ],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "f4412771",
+    "utterance": "Cancel my alarm for tomorrow morning",
+    "source_domain": "timer_alarm",
+    "annotator_id": 2,
+    "primary_intent": "timer_alarm",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "alarm",
+        "type": "ITEM",
+        "start": 0,
+        "end": 5
+      },
+      {
+        "text": "tomorrow morning",
+        "type": "TIME",
+        "start": 16,
+        "end": 32
+      }
+    ],
+    "slots": {
+      "action": "cancel"
+    },
+    "sentiment": "urgent",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The intent could also be interpreted as general knowledge about alarms, but is primarily about managing an alarm.",
+    "confidence": 0.7
+  },
+  {
+    "utterance_id": "f4412771",
+    "utterance": "Cancel my alarm for tomorrow morning",
+    "source_domain": "timer_alarm",
+    "annotator_id": 3,
+    "primary_intent": "timer_alarm",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "tomorrow morning",
+        "type": "TIME",
+        "start": 13,
+        "end": 28
+      }
+    ],
+    "slots": {
+      "ACTION": "Cancel"
+    },
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "762d0e45",
+    "utterance": "Snooze my alarm for five more minutes",
+    "source_domain": "timer_alarm",
+    "annotator_id": 1,
+    "primary_intent": "timer_alarm",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "five more minutes",
+        "type": "DURATION",
+        "start": 17,
+        "end": 34
+      }
+    ],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "762d0e45",
+    "utterance": "Snooze my alarm for five more minutes",
+    "source_domain": "timer_alarm",
+    "annotator_id": 2,
+    "primary_intent": "timer_alarm",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "five more minutes",
+        "type": "DURATION",
+        "start": 17,
+        "end": 34
+      }
+    ],
+    "slots": {
+      "DEVICE": null
+    },
+    "sentiment": "urgent",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The phrase could also imply a casual request rather than a strict command.",
+    "confidence": 0.7
+  },
+  {
+    "utterance_id": "762d0e45",
+    "utterance": "Snooze my alarm for five more minutes",
+    "source_domain": "timer_alarm",
+    "annotator_id": 3,
+    "primary_intent": "timer_alarm",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "five",
+        "type": "NUMBER",
+        "start": 15,
+        "end": 19
+      },
+      {
+        "text": "more minutes",
+        "type": "DURATION",
+        "start": 20,
+        "end": 32
+      }
+    ],
+    "slots": {
+      "duration": "five more minutes"
+    },
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.95
+  },
+  {
+    "utterance_id": "b25d568d",
+    "utterance": "Check how much time is left on my timer",
+    "source_domain": "timer_alarm",
+    "annotator_id": 1,
+    "primary_intent": "timer_alarm",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "b25d568d",
+    "utterance": "Check how much time is left on my timer",
+    "source_domain": "timer_alarm",
+    "annotator_id": 2,
+    "primary_intent": "timer_alarm",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "timer",
+        "type": "DEVICE",
+        "start": 17,
+        "end": 22
+      }
+    ],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The phrase 'how much time is left' could imply different interpretations of urgency or the type of timer.",
+    "confidence": 0.7
+  },
+  {
+    "utterance_id": "b25d568d",
+    "utterance": "Check how much time is left on my timer",
+    "source_domain": "timer_alarm",
+    "annotator_id": 3,
+    "primary_intent": "timer_alarm",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "dae94065",
+    "utterance": "Play some chill music and set a timer for 15 minutes",
+    "source_domain": "timer_alarm",
+    "annotator_id": 1,
+    "primary_intent": "music",
+    "secondary_intent": "timer_alarm",
+    "entities": [
+      {
+        "text": "15 minutes",
+        "type": "DURATION",
+        "start": 21,
+        "end": 33
+      }
+    ],
+    "slots": {
+      "genre": "chill"
+    },
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "dae94065",
+    "utterance": "Play some chill music and set a timer for 15 minutes",
+    "source_domain": "timer_alarm",
+    "annotator_id": 2,
+    "primary_intent": "music",
+    "secondary_intent": "timer_alarm",
+    "entities": [
+      {
+        "text": "chill music",
+        "type": "GENRE",
+        "start": 5,
+        "end": 15
+      },
+      {
+        "text": "15 minutes",
+        "type": "DURATION",
+        "start": 25,
+        "end": 37
+      }
+    ],
+    "slots": {
+      "DURATION": "15 minutes"
+    },
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The utterance contains multiple requests which may lead to uncertainty in intent prioritization.",
+    "confidence": 0.6
+  },
+  {
+    "utterance_id": "dae94065",
+    "utterance": "Play some chill music and set a timer for 15 minutes",
+    "source_domain": "timer_alarm",
+    "annotator_id": 3,
+    "primary_intent": "music",
+    "secondary_intent": "timer_alarm",
+    "entities": [
+      {
+        "text": "chill music",
+        "type": "GENRE",
+        "start": 10,
+        "end": 20
+      },
+      {
+        "text": "15 minutes",
+        "type": "DURATION",
+        "start": 31,
+        "end": 43
+      }
+    ],
+    "slots": {
+      "timer_duration": "15 minutes"
+    },
+    "sentiment": "casual",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.95
+  },
+  {
+    "utterance_id": "d4a019b4",
+    "utterance": "The usual for my alarm, please",
+    "source_domain": "timer_alarm",
+    "annotator_id": 1,
+    "primary_intent": "timer_alarm",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "d4a019b4",
+    "utterance": "The usual for my alarm, please",
+    "source_domain": "timer_alarm",
+    "annotator_id": 2,
+    "primary_intent": "timer_alarm",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {
+      "alarm": "usual"
+    },
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The term 'usual' is vague and could refer to different settings or times for the alarm.",
+    "confidence": 0.65
+  },
+  {
+    "utterance_id": "d4a019b4",
+    "utterance": "The usual for my alarm, please",
+    "source_domain": "timer_alarm",
+    "annotator_id": 3,
+    "primary_intent": "timer_alarm",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "48570959",
+    "utterance": "Yo, turn it up a bit",
+    "source_domain": "timer_alarm",
+    "annotator_id": 1,
+    "primary_intent": "music",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "48570959",
+    "utterance": "Yo, turn it up a bit",
+    "source_domain": "timer_alarm",
+    "annotator_id": 2,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": "smart_home",
+    "entities": [
+      {
+        "text": "it",
+        "type": "DEVICE",
+        "start": 4,
+        "end": 6
+      }
+    ],
+    "slots": {
+      "volume_change": "up a bit"
+    },
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The request could refer to both smart home controls and music volume.",
+    "confidence": 0.44
+  },
+  {
+    "utterance_id": "48570959",
+    "utterance": "Yo, turn it up a bit",
+    "source_domain": "timer_alarm",
+    "annotator_id": 3,
+    "primary_intent": "music",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {
+      "slot_name": "volume",
+      "slot_value": "a bit"
+    },
+    "sentiment": "casual",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "15237b06",
+    "utterance": "Set it to 30 minutes, no wait, make it 25",
+    "source_domain": "timer_alarm",
+    "annotator_id": 1,
+    "primary_intent": "timer_alarm",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "30 minutes",
+        "type": "DURATION",
+        "start": 10,
+        "end": 21
+      },
+      {
+        "text": "25",
+        "type": "DURATION",
+        "start": 30,
+        "end": 32
+      }
+    ],
+    "slots": {
+      "duration": "25"
+    },
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "15237b06",
+    "utterance": "Set it to 30 minutes, no wait, make it 25",
+    "source_domain": "timer_alarm",
+    "annotator_id": 2,
+    "primary_intent": "music",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "30 minutes",
+        "type": "DURATION",
+        "start": 10,
+        "end": 21
+      },
+      {
+        "text": "25",
+        "type": "NUMBER",
+        "start": 32,
+        "end": 34
+      }
+    ],
+    "slots": {
+      "duration": "25 minutes"
+    },
+    "sentiment": "urgent",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The user changes the duration from 30 to 25 minutes, which can imply uncertainty about initial intent.",
+    "confidence": 0.43
+  },
+  {
+    "utterance_id": "15237b06",
+    "utterance": "Set it to 30 minutes, no wait, make it 25",
+    "source_domain": "timer_alarm",
+    "annotator_id": 3,
+    "primary_intent": "timer_alarm",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "30 minutes",
+        "type": "DURATION",
+        "start": 10,
+        "end": 21
+      },
+      {
+        "text": "25",
+        "type": "NUMBER",
+        "start": 27,
+        "end": 29
+      }
+    ],
+    "slots": {
+      "duration": "25 minutes"
+    },
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "7867acfc",
+    "utterance": "What's it looking like for my reminders today?",
+    "source_domain": "timer_alarm",
+    "annotator_id": 1,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "7867acfc",
+    "utterance": "What's it looking like for my reminders today?",
+    "source_domain": "timer_alarm",
+    "annotator_id": 2,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "reminders",
+        "type": "ITEM",
+        "start": 10,
+        "end": 18
+      },
+      {
+        "text": "today",
+        "type": "DATE",
+        "start": 26,
+        "end": 31
+      }
+    ],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The intent could relate to asking for a general update on reminders, but could also imply a request for specific reminder details.",
+    "confidence": 0.65
+  },
+  {
+    "utterance_id": "7867acfc",
+    "utterance": "What's it looking like for my reminders today?",
+    "source_domain": "timer_alarm",
+    "annotator_id": 3,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.8
+  },
+  {
+    "utterance_id": "10c601f6",
+    "utterance": "Play the Beatles, no wait, how about some rain sounds?",
+    "source_domain": "timer_alarm",
+    "annotator_id": 1,
+    "primary_intent": "music",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "the Beatles",
+        "type": "ARTIST",
+        "start": 10,
+        "end": 20
+      }
+    ],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "10c601f6",
+    "utterance": "Play the Beatles, no wait, how about some rain sounds?",
+    "source_domain": "timer_alarm",
+    "annotator_id": 2,
+    "primary_intent": "music",
+    "secondary_intent": "weather",
+    "entities": [
+      {
+        "text": "the Beatles",
+        "type": "ARTIST",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "text": "rain sounds",
+        "type": "ITEM",
+        "start": 30,
+        "end": 41
+      }
+    ],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The user switches from a specific music request to a general sound request, creating uncertainty in intent.",
+    "confidence": 0.6
+  },
+  {
+    "utterance_id": "10c601f6",
+    "utterance": "Play the Beatles, no wait, how about some rain sounds?",
+    "source_domain": "timer_alarm",
+    "annotator_id": 3,
+    "primary_intent": "music",
+    "secondary_intent": "general_knowledge",
+    "entities": [
+      {
+        "text": "the Beatles",
+        "type": "ARTIST",
+        "start": 10,
+        "end": 20
+      },
+      {
+        "text": "rain sounds",
+        "type": "GENRE",
+        "start": 31,
+        "end": 42
+      }
+    ],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "967d9c63",
+    "utterance": "What's the weather like today?",
+    "source_domain": "weather",
+    "annotator_id": 1,
+    "primary_intent": "weather",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "today",
+        "type": "DATE",
+        "start": 16,
+        "end": 21
+      }
+    ],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "967d9c63",
+    "utterance": "What's the weather like today?",
+    "source_domain": "weather",
+    "annotator_id": 2,
+    "primary_intent": "weather",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "today",
+        "type": "DATE",
+        "start": 14,
+        "end": 19
+      }
+    ],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.7
+  },
+  {
+    "utterance_id": "967d9c63",
+    "utterance": "What's the weather like today?",
+    "source_domain": "weather",
+    "annotator_id": 3,
+    "primary_intent": "weather",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "aa11db29",
+    "utterance": "Can you give me the weekly forecast?",
+    "source_domain": "weather",
+    "annotator_id": 1,
+    "primary_intent": "weather",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {
+      "slot_name": "weekly_forecast"
+    },
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "aa11db29",
+    "utterance": "Can you give me the weekly forecast?",
+    "source_domain": "weather",
+    "annotator_id": 2,
+    "primary_intent": "weather",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "weekly",
+        "type": "DURATION",
+        "start": 10,
+        "end": 16
+      },
+      {
+        "text": "forecast",
+        "type": "ITEM",
+        "start": 17,
+        "end": 24
+      }
+    ],
+    "slots": {
+      "time": "weekly"
+    },
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.7
+  },
+  {
+    "utterance_id": "aa11db29",
+    "utterance": "Can you give me the weekly forecast?",
+    "source_domain": "weather",
+    "annotator_id": 3,
+    "primary_intent": "weather",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "22719570",
+    "utterance": "Is it going to rain this weekend?",
+    "source_domain": "weather",
+    "annotator_id": 1,
+    "primary_intent": "weather",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "this weekend",
+        "type": "TIME",
+        "start": 16,
+        "end": 26
+      }
+    ],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "22719570",
+    "utterance": "Is it going to rain this weekend?",
+    "source_domain": "weather",
+    "annotator_id": 2,
+    "primary_intent": "weather",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "this weekend",
+        "type": "DURATION",
+        "start": 12,
+        "end": 23
+      }
+    ],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The phrase 'this weekend' could refer to different weekends depending on current context, and it's not clear if the user is asking about a specific location.",
+    "confidence": 0.7
+  },
+  {
+    "utterance_id": "22719570",
+    "utterance": "Is it going to rain this weekend?",
+    "source_domain": "weather",
+    "annotator_id": 3,
+    "primary_intent": "weather",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "this weekend",
+        "type": "TIME",
+        "start": 18,
+        "end": 29
+      }
+    ],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.95
+  },
+  {
+    "utterance_id": "a6c00489",
+    "utterance": "Yo, what's it looking like out there?",
+    "source_domain": "weather",
+    "annotator_id": 1,
+    "primary_intent": "weather",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "a6c00489",
+    "utterance": "Yo, what's it looking like out there?",
+    "source_domain": "weather",
+    "annotator_id": 2,
+    "primary_intent": "shopping",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The phrase 'what's it looking like out there?' could refer to different contexts (e.g., weather, traffic), but the weather context seems more likely.",
+    "confidence": 0.4
+  },
+  {
+    "utterance_id": "a6c00489",
+    "utterance": "Yo, what's it looking like out there?",
+    "source_domain": "weather",
+    "annotator_id": 3,
+    "primary_intent": "weather",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "95ad5d71",
+    "utterance": "Set it to 72...no, wait, I meant the thermostat!",
+    "source_domain": "weather",
+    "annotator_id": 1,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "72",
+        "type": "TEMPERATURE",
+        "start": 10,
+        "end": 12
+      },
+      {
+        "text": "thermostat",
+        "type": "DEVICE",
+        "start": 24,
+        "end": 34
+      }
+    ],
+    "slots": {
+      "temperature": "72"
+    },
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "95ad5d71",
+    "utterance": "Set it to 72...no, wait, I meant the thermostat!",
+    "source_domain": "weather",
+    "annotator_id": 2,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "72",
+        "type": "TEMPERATURE",
+        "start": 10,
+        "end": 12
+      },
+      {
+        "text": "thermostat",
+        "type": "DEVICE",
+        "start": 30,
+        "end": 39
+      }
+    ],
+    "slots": {
+      "temperature": "72",
+      "device": "thermostat"
+    },
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The initial command could refer to other devices or actions, and the speaker's modification introduces uncertainty.",
+    "confidence": 0.49
+  },
+  {
+    "utterance_id": "95ad5d71",
+    "utterance": "Set it to 72...no, wait, I meant the thermostat!",
+    "source_domain": "weather",
+    "annotator_id": 3,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "72",
+        "type": "TEMPERATURE",
+        "start": 10,
+        "end": 12
+      }
+    ],
+    "slots": {
+      "DEVICE": "thermostat"
+    },
+    "sentiment": "casual",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "75a0f3e2",
+    "utterance": "Turn off the lights and tell me what the weather is tomorrow",
+    "source_domain": "weather",
+    "annotator_id": 1,
+    "primary_intent": "smart_home",
+    "secondary_intent": "weather",
+    "entities": [],
+    "slots": {
+      "TIME": "tomorrow"
+    },
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "75a0f3e2",
+    "utterance": "Turn off the lights and tell me what the weather is tomorrow",
+    "source_domain": "weather",
+    "annotator_id": 2,
+    "primary_intent": "smart_home",
+    "secondary_intent": "weather",
+    "entities": [
+      {
+        "text": "the lights",
+        "type": "DEVICE",
+        "start": 10,
+        "end": 20
+      },
+      {
+        "text": "the weather",
+        "type": "GENERAL_KNOWLEDGE",
+        "start": 30,
+        "end": 41
+      },
+      {
+        "text": "tomorrow",
+        "type": "DATE",
+        "start": 44,
+        "end": 52
+      }
+    ],
+    "slots": {
+      "ACTION": "Turn off",
+      "TIME": "tomorrow"
+    },
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The utterance contains multiple commands that could be interpreted differently based on context.",
+    "confidence": 0.7
+  },
+  {
+    "utterance_id": "75a0f3e2",
+    "utterance": "Turn off the lights and tell me what the weather is tomorrow",
+    "source_domain": "weather",
+    "annotator_id": 3,
+    "primary_intent": "smart_home",
+    "secondary_intent": "weather",
+    "entities": [],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "e14ae075",
+    "utterance": "I need a rain check on my plans, what's the forecast?",
+    "source_domain": "weather",
+    "annotator_id": 1,
+    "primary_intent": "weather",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "e14ae075",
+    "utterance": "I need a rain check on my plans, what's the forecast?",
+    "source_domain": "weather",
+    "annotator_id": 2,
+    "primary_intent": "weather",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "rain check",
+        "type": "ITEM",
+        "start": 7,
+        "end": 16
+      },
+      {
+        "text": "plans",
+        "type": "ITEM",
+        "start": 20,
+        "end": 25
+      },
+      {
+        "text": "forecast",
+        "type": "GENERAL",
+        "start": 34,
+        "end": 41
+      }
+    ],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The phrase 'rain check' may imply a need for a reschedule, and the user is also asking for the weather forecast, leading to uncertainty in main intent.",
+    "confidence": 0.7
+  },
+  {
+    "utterance_id": "e14ae075",
+    "utterance": "I need a rain check on my plans, what's the forecast?",
+    "source_domain": "weather",
+    "annotator_id": 3,
+    "primary_intent": "weather",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "18201697",
+    "utterance": "I'm cold, can you make it warmer?",
+    "source_domain": "weather",
+    "annotator_id": 1,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "warmer",
+        "type": "TEMPERATURE",
+        "start": 19,
+        "end": 25
+      }
+    ],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "18201697",
+    "utterance": "I'm cold, can you make it warmer?",
+    "source_domain": "weather",
+    "annotator_id": 2,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "cold",
+        "type": "TEMPERATURE",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "text": "warmer",
+        "type": "TEMPERATURE",
+        "start": 21,
+        "end": 27
+      }
+    ],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The request could be interpreted in various ways depending on the context (e.g., if it's a thermostat command or a general comment), leading to ambiguity.",
+    "confidence": 0.7
+  },
+  {
+    "utterance_id": "18201697",
+    "utterance": "I'm cold, can you make it warmer?",
+    "source_domain": "weather",
+    "annotator_id": 3,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "warmer",
+        "type": "TEMPERATURE",
+        "start": 17,
+        "end": 23
+      }
+    ],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "4f95997c",
+    "utterance": "Check my list for tomorrow and the weather while you're at it",
+    "source_domain": "weather",
+    "annotator_id": 1,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": "weather",
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "4f95997c",
+    "utterance": "Check my list for tomorrow and the weather while you're at it",
+    "source_domain": "weather",
+    "annotator_id": 2,
+    "primary_intent": "smart_home",
+    "secondary_intent": "general_knowledge",
+    "entities": [
+      {
+        "text": "list",
+        "type": "ITEM",
+        "start": 10,
+        "end": 14
+      },
+      {
+        "text": "tomorrow",
+        "type": "DATE",
+        "start": 18,
+        "end": 26
+      },
+      {
+        "text": "weather",
+        "type": "ITEM",
+        "start": 30,
+        "end": 36
+      }
+    ],
+    "slots": {
+      "date": "tomorrow"
+    },
+    "sentiment": "frustrated",
+    "is_ambiguous": true,
+    "ambiguity_reason": "Multiple intents present (weather and checking a list), unclear which is primary.",
+    "confidence": 0.39
+  },
+  {
+    "utterance_id": "4f95997c",
+    "utterance": "Check my list for tomorrow and the weather while you're at it",
+    "source_domain": "weather",
+    "annotator_id": 3,
+    "primary_intent": "shopping",
+    "secondary_intent": "weather",
+    "entities": [
+      {
+        "text": "tomorrow",
+        "type": "DATE",
+        "start": 20,
+        "end": 27
+      }
+    ],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.85
+  },
+  {
+    "utterance_id": "3b973f6c",
+    "utterance": "Play rain sounds, but also, what's the temperature outside?",
+    "source_domain": "weather",
+    "annotator_id": 1,
+    "primary_intent": "music",
+    "secondary_intent": "weather",
+    "entities": [],
+    "slots": {
+      "slot_name": "rain sounds"
+    },
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "3b973f6c",
+    "utterance": "Play rain sounds, but also, what's the temperature outside?",
+    "source_domain": "weather",
+    "annotator_id": 2,
+    "primary_intent": "music",
+    "secondary_intent": "weather",
+    "entities": [
+      {
+        "text": "rain sounds",
+        "type": "ITEM",
+        "start": 5,
+        "end": 15
+      },
+      {
+        "text": "temperature",
+        "type": "TEMPERATURE",
+        "start": 20,
+        "end": 30
+      }
+    ],
+    "slots": {
+      "location": "outside"
+    },
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The utterance contains two distinct requests that could lead to uncertainty about prioritization.",
+    "confidence": 0.7
+  },
+  {
+    "utterance_id": "3b973f6c",
+    "utterance": "Play rain sounds, but also, what's the temperature outside?",
+    "source_domain": "weather",
+    "annotator_id": 3,
+    "primary_intent": "music",
+    "secondary_intent": "weather",
+    "entities": [],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "1244a037",
+    "utterance": "Add milk and eggs to my shopping cart",
+    "source_domain": "shopping",
+    "annotator_id": 1,
+    "primary_intent": "shopping",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "milk",
+        "type": "ITEM",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "text": "eggs",
+        "type": "ITEM",
+        "start": 14,
+        "end": 18
+      }
+    ],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "1244a037",
+    "utterance": "Add milk and eggs to my shopping cart",
+    "source_domain": "shopping",
+    "annotator_id": 2,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "milk",
+        "type": "ITEM",
+        "start": 4,
+        "end": 8
+      },
+      {
+        "text": "eggs",
+        "type": "ITEM",
+        "start": 13,
+        "end": 17
+      },
+      {
+        "text": "shopping cart",
+        "type": "ITEM",
+        "start": 21,
+        "end": 34
+      }
+    ],
+    "slots": {},
+    "sentiment": "urgent",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The intent could relate to adding items in various contexts, but shopping is the most relevant here.",
+    "confidence": 0.39
+  },
+  {
+    "utterance_id": "1244a037",
+    "utterance": "Add milk and eggs to my shopping cart",
+    "source_domain": "shopping",
+    "annotator_id": 3,
+    "primary_intent": "shopping",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "milk",
+        "type": "ITEM",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "text": "eggs",
+        "type": "ITEM",
+        "start": 14,
+        "end": 18
+      }
+    ],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "78b1dee3",
+    "utterance": "Reorder my usual snacks",
+    "source_domain": "shopping",
+    "annotator_id": 1,
+    "primary_intent": "shopping",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "snacks",
+        "type": "ITEM",
+        "start": 10,
+        "end": 15
+      }
+    ],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "78b1dee3",
+    "utterance": "Reorder my usual snacks",
+    "source_domain": "shopping",
+    "annotator_id": 2,
+    "primary_intent": "shopping",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "snacks",
+        "type": "ITEM",
+        "start": 16,
+        "end": 21
+      }
+    ],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The phrase 'my usual snacks' could imply a specific type of snacks or just a general category, leading to uncertainty about the exact items to reorder.",
+    "confidence": 0.6
+  },
+  {
+    "utterance_id": "78b1dee3",
+    "utterance": "Reorder my usual snacks",
+    "source_domain": "shopping",
+    "annotator_id": 3,
+    "primary_intent": "shopping",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "snacks",
+        "type": "ITEM",
+        "start": 10,
+        "end": 15
+      }
+    ],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "d07392f2",
+    "utterance": "What\u2019s the status of my last order?",
+    "source_domain": "shopping",
+    "annotator_id": 1,
+    "primary_intent": "shopping",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "d07392f2",
+    "utterance": "What\u2019s the status of my last order?",
+    "source_domain": "shopping",
+    "annotator_id": 2,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "my last order",
+        "type": "ITEM",
+        "start": 14,
+        "end": 27
+      }
+    ],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The phrase 'last order' could refer to different types of orders (e.g., groceries, online shopping), and the intent could also be interpreted in different contexts.",
+    "confidence": 0.41
+  },
+  {
+    "utterance_id": "d07392f2",
+    "utterance": "What\u2019s the status of my last order?",
+    "source_domain": "shopping",
+    "annotator_id": 3,
+    "primary_intent": "shopping",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "d181c19c",
+    "utterance": "Find me some deals on running shoes",
+    "source_domain": "shopping",
+    "annotator_id": 1,
+    "primary_intent": "shopping",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "running shoes",
+        "type": "ITEM",
+        "start": 15,
+        "end": 27
+      }
+    ],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "d181c19c",
+    "utterance": "Find me some deals on running shoes",
+    "source_domain": "shopping",
+    "annotator_id": 2,
+    "primary_intent": "shopping",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "deals",
+        "type": "ITEM",
+        "start": 0,
+        "end": 5
+      },
+      {
+        "text": "running shoes",
+        "type": "ITEM",
+        "start": 11,
+        "end": 23
+      }
+    ],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The request could imply a specific type of deal or just general deals, leading to uncertainty.",
+    "confidence": 0.7
+  },
+  {
+    "utterance_id": "d181c19c",
+    "utterance": "Find me some deals on running shoes",
+    "source_domain": "shopping",
+    "annotator_id": 3,
+    "primary_intent": "shopping",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "running shoes",
+        "type": "ITEM",
+        "start": 13,
+        "end": 25
+      }
+    ],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "f39f40c2",
+    "utterance": "Check my list",
+    "source_domain": "shopping",
+    "annotator_id": 1,
+    "primary_intent": "shopping",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "f39f40c2",
+    "utterance": "Check my list",
+    "source_domain": "shopping",
+    "annotator_id": 2,
+    "primary_intent": "shopping",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "my list",
+        "type": "ITEM",
+        "start": 0,
+        "end": 8
+      }
+    ],
+    "slots": {},
+    "sentiment": "urgent",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The term 'list' could refer to various types of lists, such as a shopping list or a music playlist.",
+    "confidence": 0.6
+  },
+  {
+    "utterance_id": "f39f40c2",
+    "utterance": "Check my list",
+    "source_domain": "shopping",
+    "annotator_id": 3,
+    "primary_intent": "shopping",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "33707a1a",
+    "utterance": "Hey, can you get that thing again?",
+    "source_domain": "shopping",
+    "annotator_id": 1,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.8
+  },
+  {
+    "utterance_id": "33707a1a",
+    "utterance": "Hey, can you get that thing again?",
+    "source_domain": "shopping",
+    "annotator_id": 2,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "that thing",
+        "type": "ITEM",
+        "start": 12,
+        "end": 22
+      }
+    ],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The phrase 'that thing' is vague and could refer to various items, making it unclear what is being requested.",
+    "confidence": 0.6
+  },
+  {
+    "utterance_id": "33707a1a",
+    "utterance": "Hey, can you get that thing again?",
+    "source_domain": "shopping",
+    "annotator_id": 3,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.7
+  },
+  {
+    "utterance_id": "fd3b114f",
+    "utterance": "Turn off the lights and add some bread to my cart",
+    "source_domain": "shopping",
+    "annotator_id": 1,
+    "primary_intent": "smart_home",
+    "secondary_intent": "shopping",
+    "entities": [
+      {
+        "text": "lights",
+        "type": "DEVICE",
+        "start": 10,
+        "end": 15
+      },
+      {
+        "text": "bread",
+        "type": "ITEM",
+        "start": 27,
+        "end": 32
+      }
+    ],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "fd3b114f",
+    "utterance": "Turn off the lights and add some bread to my cart",
+    "source_domain": "shopping",
+    "annotator_id": 2,
+    "primary_intent": "smart_home",
+    "secondary_intent": "shopping",
+    "entities": [
+      {
+        "text": "lights",
+        "type": "DEVICE",
+        "start": 10,
+        "end": 15
+      },
+      {
+        "text": "bread",
+        "type": "ITEM",
+        "start": 25,
+        "end": 30
+      },
+      {
+        "text": "cart",
+        "type": "ENTITY_TYPE",
+        "start": 31,
+        "end": 35
+      }
+    ],
+    "slots": {
+      "DEVICE": "lights",
+      "ITEM": "bread"
+    },
+    "sentiment": "urgent",
+    "is_ambiguous": true,
+    "ambiguity_reason": "Combines commands related to different intents that may lead to confusion on priority.",
+    "confidence": 0.6
+  },
+  {
+    "utterance_id": "fd3b114f",
+    "utterance": "Turn off the lights and add some bread to my cart",
+    "source_domain": "shopping",
+    "annotator_id": 3,
+    "primary_intent": "smart_home",
+    "secondary_intent": "shopping",
+    "entities": [
+      {
+        "text": "lights",
+        "type": "DEVICE",
+        "start": 14,
+        "end": 19
+      },
+      {
+        "text": "bread",
+        "type": "ITEM",
+        "start": 30,
+        "end": 35
+      }
+    ],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "6c5ca9d3",
+    "utterance": "I'm cold",
+    "source_domain": "shopping",
+    "annotator_id": 1,
+    "primary_intent": "weather",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "cold",
+        "type": "TEMPERATURE",
+        "start": 5,
+        "end": 9
+      }
+    ],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "6c5ca9d3",
+    "utterance": "I'm cold",
+    "source_domain": "shopping",
+    "annotator_id": 2,
+    "primary_intent": "weather",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "cold",
+        "type": "TEMPERATURE",
+        "start": 5,
+        "end": 9
+      }
+    ],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The utterance could imply a desire for temperature control in a smart home setting or simply express discomfort due to cold. The primary context is unclear.",
+    "confidence": 0.6
+  },
+  {
+    "utterance_id": "6c5ca9d3",
+    "utterance": "I'm cold",
+    "source_domain": "shopping",
+    "annotator_id": 3,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "cold",
+        "type": "TEMPERATURE",
+        "start": 5,
+        "end": 9
+      }
+    ],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "12537d9d",
+    "utterance": "Play be Beatles",
+    "source_domain": "shopping",
+    "annotator_id": 1,
+    "primary_intent": "music",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "be Beatles",
+        "type": "ARTIST",
+        "start": 5,
+        "end": 15
+      }
+    ],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "12537d9d",
+    "utterance": "Play be Beatles",
+    "source_domain": "shopping",
+    "annotator_id": 2,
+    "primary_intent": "music",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "the Beatles",
+        "type": "ARTIST",
+        "start": 5,
+        "end": 14
+      }
+    ],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The phrase 'Play be Beatles' could be interpreted differently based on context, such as a command versus a request, or the specific intention behind mentioning the artist.",
+    "confidence": 0.7
+  },
+  {
+    "utterance_id": "12537d9d",
+    "utterance": "Play be Beatles",
+    "source_domain": "shopping",
+    "annotator_id": 3,
+    "primary_intent": "music",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "Beatles",
+        "type": "ARTIST",
+        "start": 5,
+        "end": 12
+      }
+    ],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "106bf0bd",
+    "utterance": "Do the same as yesterday, but with a twist",
+    "source_domain": "shopping",
+    "annotator_id": 1,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "106bf0bd",
+    "utterance": "Do the same as yesterday, but with a twist",
+    "source_domain": "shopping",
+    "annotator_id": 2,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The utterance could pertain to different contexts without clear indication of what action or subject is being referred to as 'the same as yesterday'.",
+    "confidence": 0.6
+  },
+  {
+    "utterance_id": "106bf0bd",
+    "utterance": "Do the same as yesterday, but with a twist",
+    "source_domain": "shopping",
+    "annotator_id": 3,
+    "primary_intent": "music",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.8
+  },
+  {
+    "utterance_id": "c8f4845d",
+    "utterance": "What\u2019s the capital of Australia?",
+    "source_domain": "general_knowledge",
+    "annotator_id": 1,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "Australia",
+        "type": "LOCATION",
+        "start": 20,
+        "end": 28
+      }
+    ],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "c8f4845d",
+    "utterance": "What\u2019s the capital of Australia?",
+    "source_domain": "general_knowledge",
+    "annotator_id": 2,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "Australia",
+        "type": "LOCATION",
+        "start": 20,
+        "end": 27
+      }
+    ],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.7
+  },
+  {
+    "utterance_id": "c8f4845d",
+    "utterance": "What\u2019s the capital of Australia?",
+    "source_domain": "general_knowledge",
+    "annotator_id": 3,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "Australia",
+        "type": "LOCATION",
+        "start": 16,
+        "end": 23
+      }
+    ],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "7783dda5",
+    "utterance": "Define photosynthesis.",
+    "source_domain": "general_knowledge",
+    "annotator_id": 1,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "7783dda5",
+    "utterance": "Define photosynthesis.",
+    "source_domain": "general_knowledge",
+    "annotator_id": 2,
+    "primary_intent": "weather",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The request could imply seeking a definition in varying contexts, making it less clear.",
+    "confidence": 0.4
+  },
+  {
+    "utterance_id": "7783dda5",
+    "utterance": "Define photosynthesis.",
+    "source_domain": "general_knowledge",
+    "annotator_id": 3,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "ef2a5705",
+    "utterance": "How do I change a flat tire?",
+    "source_domain": "general_knowledge",
+    "annotator_id": 1,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "ef2a5705",
+    "utterance": "How do I change a flat tire?",
+    "source_domain": "general_knowledge",
+    "annotator_id": 2,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The intent could also be interpreted as a practical or instructional request, making it slightly ambiguous regarding its primary intent.",
+    "confidence": 0.6
+  },
+  {
+    "utterance_id": "ef2a5705",
+    "utterance": "How do I change a flat tire?",
+    "source_domain": "general_knowledge",
+    "annotator_id": 3,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "43d5c25b",
+    "utterance": "What\u2019s 15% of 250?",
+    "source_domain": "general_knowledge",
+    "annotator_id": 1,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "15",
+        "type": "NUMBER",
+        "start": 3,
+        "end": 5
+      },
+      {
+        "text": "250",
+        "type": "NUMBER",
+        "start": 10,
+        "end": 13
+      }
+    ],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "43d5c25b",
+    "utterance": "What\u2019s 15% of 250?",
+    "source_domain": "general_knowledge",
+    "annotator_id": 2,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "15",
+        "type": "NUMBER",
+        "start": 6,
+        "end": 8
+      },
+      {
+        "text": "250",
+        "type": "NUMBER",
+        "start": 12,
+        "end": 15
+      }
+    ],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The request could relate to a calculation or a shopping context; unclear intent.",
+    "confidence": 0.36
+  },
+  {
+    "utterance_id": "43d5c25b",
+    "utterance": "What\u2019s 15% of 250?",
+    "source_domain": "general_knowledge",
+    "annotator_id": 3,
+    "primary_intent": "general_knowledge",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "15%",
+        "type": "NUMBER",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "text": "250",
+        "type": "NUMBER",
+        "start": 10,
+        "end": 13
+      }
+    ],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "ed536827",
+    "utterance": "Play rain sounds, like the calming ones.",
+    "source_domain": "general_knowledge",
+    "annotator_id": 1,
+    "primary_intent": "music",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "ed536827",
+    "utterance": "Play rain sounds, like the calming ones.",
+    "source_domain": "general_knowledge",
+    "annotator_id": 2,
+    "primary_intent": "music",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "rain sounds",
+        "type": "ITEM",
+        "start": 5,
+        "end": 16
+      },
+      {
+        "text": "calming ones",
+        "type": "ITEM",
+        "start": 18,
+        "end": 29
+      }
+    ],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The specific type of 'rain sounds' and what constitutes 'calming' could vary, leading to uncertainty in how to proceed.",
+    "confidence": 0.7
+  },
+  {
+    "utterance_id": "ed536827",
+    "utterance": "Play rain sounds, like the calming ones.",
+    "source_domain": "general_knowledge",
+    "annotator_id": 3,
+    "primary_intent": "music",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "rain sounds",
+        "type": "GENRE",
+        "start": 5,
+        "end": 15
+      }
+    ],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "8a797050",
+    "utterance": "Turn it up a notch, please.",
+    "source_domain": "general_knowledge",
+    "annotator_id": 1,
+    "primary_intent": "music",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "8a797050",
+    "utterance": "Turn it up a notch, please.",
+    "source_domain": "general_knowledge",
+    "annotator_id": 2,
+    "primary_intent": "music",
+    "secondary_intent": "smart_home",
+    "entities": [],
+    "slots": {
+      "ACTION": "turn up",
+      "NUMBER": "a notch"
+    },
+    "sentiment": "polite",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The phrase could refer to increasing volume for music or adjusting settings in a smart home context.",
+    "confidence": 0.7
+  },
+  {
+    "utterance_id": "8a797050",
+    "utterance": "Turn it up a notch, please.",
+    "source_domain": "general_knowledge",
+    "annotator_id": 3,
+    "primary_intent": "music",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "cc641dd6",
+    "utterance": "Set it to 72 for now, I think.",
+    "source_domain": "general_knowledge",
+    "annotator_id": 1,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "72",
+        "type": "TEMPERATURE",
+        "start": 10,
+        "end": 12
+      }
+    ],
+    "slots": {
+      "temperature": 72
+    },
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "cc641dd6",
+    "utterance": "Set it to 72 for now, I think.",
+    "source_domain": "general_knowledge",
+    "annotator_id": 2,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "72",
+        "type": "TEMPERATURE",
+        "start": 12,
+        "end": 14
+      }
+    ],
+    "slots": {
+      "temperature": "72"
+    },
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The phrase 'for now, I think' introduces uncertainty about whether the temperature should be set permanently or temporarily.",
+    "confidence": 0.7
+  },
+  {
+    "utterance_id": "cc641dd6",
+    "utterance": "Set it to 72 for now, I think.",
+    "source_domain": "general_knowledge",
+    "annotator_id": 3,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "72",
+        "type": "TEMPERATURE",
+        "start": 10,
+        "end": 12
+      }
+    ],
+    "slots": {
+      "temperature": 72
+    },
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "ee7284b6",
+    "utterance": "Can you check my list... you know, the one for groceries?",
+    "source_domain": "general_knowledge",
+    "annotator_id": 1,
+    "primary_intent": "shopping",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "ee7284b6",
+    "utterance": "Can you check my list... you know, the one for groceries?",
+    "source_domain": "general_knowledge",
+    "annotator_id": 2,
+    "primary_intent": "smart_home",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "my list",
+        "type": "ITEM",
+        "start": 12,
+        "end": 19
+      },
+      {
+        "text": "groceries",
+        "type": "ITEM",
+        "start": 31,
+        "end": 40
+      }
+    ],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The phrase 'the one for groceries' is vague and could refer to different lists or contexts.",
+    "confidence": 0.42
+  },
+  {
+    "utterance_id": "ee7284b6",
+    "utterance": "Can you check my list... you know, the one for groceries?",
+    "source_domain": "general_knowledge",
+    "annotator_id": 3,
+    "primary_intent": "shopping",
+    "secondary_intent": null,
+    "entities": [],
+    "slots": {},
+    "sentiment": "polite",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "5c5a913f",
+    "utterance": "Yo, bump that track I love, and also what's the weather looking like later?",
+    "source_domain": "general_knowledge",
+    "annotator_id": 1,
+    "primary_intent": "music",
+    "secondary_intent": "weather",
+    "entities": [],
+    "slots": {
+      "track": "that track I love"
+    },
+    "sentiment": "casual",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 1.0
+  },
+  {
+    "utterance_id": "5c5a913f",
+    "utterance": "Yo, bump that track I love, and also what's the weather looking like later?",
+    "source_domain": "general_knowledge",
+    "annotator_id": 2,
+    "primary_intent": "music",
+    "secondary_intent": "weather",
+    "entities": [
+      {
+        "text": "that track I love",
+        "type": "SONG",
+        "start": 9,
+        "end": 25
+      },
+      {
+        "text": "weather",
+        "type": "ITEM",
+        "start": 34,
+        "end": 40
+      }
+    ],
+    "slots": {
+      "TIME": "later"
+    },
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The user combines music and weather requests, making it unclear which is the primary intent.",
+    "confidence": 0.6
+  },
+  {
+    "utterance_id": "5c5a913f",
+    "utterance": "Yo, bump that track I love, and also what's the weather looking like later?",
+    "source_domain": "general_knowledge",
+    "annotator_id": 3,
+    "primary_intent": "music",
+    "secondary_intent": "weather",
+    "entities": [],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "c525139a",
+    "utterance": "Play the Beatles... no wait, I meant to say play some lo-fi beats.",
+    "source_domain": "general_knowledge",
+    "annotator_id": 1,
+    "primary_intent": "music",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "the Beatles",
+        "type": "ARTIST",
+        "start": 10,
+        "end": 20
+      },
+      {
+        "text": "lo-fi beats",
+        "type": "GENRE",
+        "start": 38,
+        "end": 50
+      }
+    ],
+    "slots": {},
+    "sentiment": "neutral",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  },
+  {
+    "utterance_id": "c525139a",
+    "utterance": "Play the Beatles... no wait, I meant to say play some lo-fi beats.",
+    "source_domain": "general_knowledge",
+    "annotator_id": 2,
+    "primary_intent": "timer_alarm",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "The Beatles",
+        "type": "ARTIST",
+        "start": 5,
+        "end": 12
+      },
+      {
+        "text": "lo-fi beats",
+        "type": "GENRE",
+        "start": 36,
+        "end": 48
+      }
+    ],
+    "slots": {
+      "action": "play"
+    },
+    "sentiment": "casual",
+    "is_ambiguous": true,
+    "ambiguity_reason": "The user changes their request from one type of music to another.",
+    "confidence": 0.4
+  },
+  {
+    "utterance_id": "c525139a",
+    "utterance": "Play the Beatles... no wait, I meant to say play some lo-fi beats.",
+    "source_domain": "general_knowledge",
+    "annotator_id": 3,
+    "primary_intent": "music",
+    "secondary_intent": null,
+    "entities": [
+      {
+        "text": "lo-fi beats",
+        "type": "GENRE",
+        "start": 22,
+        "end": 34
+      }
+    ],
+    "slots": {},
+    "sentiment": "casual",
+    "is_ambiguous": false,
+    "ambiguity_reason": null,
+    "confidence": 0.9
+  }
+]

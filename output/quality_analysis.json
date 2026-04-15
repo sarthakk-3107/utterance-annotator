@@ -1,0 +1,372 @@
+{
+  "total_annotations": 180,
+  "unique_utterances": 59,
+  "annotators": [
+    1,
+    2,
+    3
+  ],
+  "intent_distribution": {
+    "general_knowledge": 48,
+    "smart_home": 35,
+    "music": 32,
+    "shopping": 22,
+    "timer_alarm": 21,
+    "weather": 20
+  },
+  "sentiment_distribution": {
+    "neutral": 78,
+    "casual": 50,
+    "polite": 39,
+    "urgent": 11,
+    "frustrated": 2
+  },
+  "ambiguity_rate": 33.89,
+  "avg_confidence": 0.768,
+  "low_confidence_annotations": 53,
+  "inter_annotator_agreement": {
+    "primary_intent_A1_vs_A2_agreement": 0.644,
+    "primary_intent_A1_vs_A2_kappa": 0.565,
+    "primary_intent_A1_vs_A3_agreement": 0.915,
+    "primary_intent_A1_vs_A3_kappa": 0.896,
+    "primary_intent_A2_vs_A3_agreement": 0.61,
+    "primary_intent_A2_vs_A3_kappa": 0.525,
+    "primary_intent_avg_agreement": 0.723,
+    "primary_intent_avg_kappa": 0.662,
+    "primary_intent_kappa_interpretation": "Substantial",
+    "sentiment_A1_vs_A2_agreement": 0.254,
+    "sentiment_A1_vs_A2_kappa": 0.085,
+    "sentiment_A1_vs_A3_agreement": 0.271,
+    "sentiment_A1_vs_A3_kappa": 0.086,
+    "sentiment_A2_vs_A3_agreement": 0.407,
+    "sentiment_A2_vs_A3_kappa": 0.264,
+    "sentiment_avg_agreement": 0.311,
+    "sentiment_avg_kappa": 0.145,
+    "sentiment_kappa_interpretation": "Slight"
+  },
+  "error_trends": [
+    {
+      "utterance_id": "0779f387",
+      "utterance": "set the thermostat to 72",
+      "conflicting_intents": [
+        "smart_home",
+        "shopping"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "65d92f1b",
+      "utterance": "hey, can you turn it down a bit?",
+      "conflicting_intents": [
+        "smart_home",
+        "music"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "ef029cb7",
+      "utterance": "play some rain sounds",
+      "conflicting_intents": [
+        "music",
+        "shopping"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "aaaf3013",
+      "utterance": "start the vacuum and also check my grocery list",
+      "conflicting_intents": [
+        "smart_home",
+        "shopping"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "792a1688",
+      "utterance": "what's the weather tomorrow?",
+      "conflicting_intents": [
+        "weather",
+        "general_knowledge"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "2db95e8e",
+      "utterance": "l",
+      "conflicting_intents": [
+        "general_knowledge",
+        "music"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "41529076",
+      "utterance": "y",
+      "conflicting_intents": [
+        "general_knowledge",
+        "shopping"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "7215ee9c",
+      "utterance": " ",
+      "conflicting_intents": [
+        "general_knowledge",
+        "smart_home"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "03c7c0ac",
+      "utterance": "s",
+      "conflicting_intents": [
+        "general_knowledge",
+        "smart_home"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "d9567975",
+      "utterance": "o",
+      "conflicting_intents": [
+        "general_knowledge",
+        "shopping"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "e1671797",
+      "utterance": "e",
+      "conflicting_intents": [
+        "general_knowledge",
+        "weather"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "48570959",
+      "utterance": "Yo, turn it up a bit",
+      "conflicting_intents": [
+        "music",
+        "general_knowledge"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "15237b06",
+      "utterance": "Set it to 30 minutes, no wait, make it 25",
+      "conflicting_intents": [
+        "timer_alarm",
+        "music"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "a6c00489",
+      "utterance": "Yo, what's it looking like out there?",
+      "conflicting_intents": [
+        "weather",
+        "shopping"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "95ad5d71",
+      "utterance": "Set it to 72...no, wait, I meant the thermostat!",
+      "conflicting_intents": [
+        "smart_home",
+        "general_knowledge"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "4f95997c",
+      "utterance": "Check my list for tomorrow and the weather while you're at it",
+      "conflicting_intents": [
+        "general_knowledge",
+        "smart_home",
+        "shopping"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "high"
+    },
+    {
+      "utterance_id": "1244a037",
+      "utterance": "Add milk and eggs to my shopping cart",
+      "conflicting_intents": [
+        "shopping",
+        "general_knowledge"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "d07392f2",
+      "utterance": "What\u2019s the status of my last order?",
+      "conflicting_intents": [
+        "shopping",
+        "smart_home"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "6c5ca9d3",
+      "utterance": "I'm cold",
+      "conflicting_intents": [
+        "weather",
+        "smart_home"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "106bf0bd",
+      "utterance": "Do the same as yesterday, but with a twist",
+      "conflicting_intents": [
+        "general_knowledge",
+        "music"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "7783dda5",
+      "utterance": "Define photosynthesis.",
+      "conflicting_intents": [
+        "general_knowledge",
+        "weather"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "43d5c25b",
+      "utterance": "What\u2019s 15% of 250?",
+      "conflicting_intents": [
+        "general_knowledge",
+        "smart_home"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "ee7284b6",
+      "utterance": "Can you check my list... you know, the one for groceries?",
+      "conflicting_intents": [
+        "shopping",
+        "smart_home"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "c525139a",
+      "utterance": "Play the Beatles... no wait, I meant to say play some lo-fi beats.",
+      "conflicting_intents": [
+        "music",
+        "timer_alarm"
+      ],
+      "issue": "intent_disagreement",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "0779f387",
+      "utterance": "set the thermostat to 72",
+      "annotator": 2,
+      "confidence": 0.35,
+      "issue": "low_confidence",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "ef029cb7",
+      "utterance": "play some rain sounds",
+      "annotator": 2,
+      "confidence": 0.42,
+      "issue": "low_confidence",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "28a9f591",
+      "utterance": "do that thing again",
+      "annotator": 3,
+      "confidence": 0.5,
+      "issue": "low_confidence",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "792a1688",
+      "utterance": "what's the weather tomorrow?",
+      "annotator": 2,
+      "confidence": 0.48,
+      "issue": "low_confidence",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "44c29edb",
+      "utterance": "P",
+      "annotator": 3,
+      "confidence": 0.1,
+      "issue": "low_confidence",
+      "severity": "medium"
+    },
+    {
+      "utterance_id": "2db95e8e",
+      "utterance": "l",
+      "annotator": 2,
+      "confidence": 0.53,
+      "issue": "low_confidence",
+      "severity": "medium"
+    }
+  ],
+  "total_disagreements": 24,
+  "disagreement_rate": 40.68,
+  "domain_quality": {
+    "smart_home": {
+      "count": 30,
+      "avg_confidence": 0.805,
+      "ambiguity_rate": 30.0
+    },
+    "music": {
+      "count": 30,
+      "avg_confidence": 0.506,
+      "ambiguity_rate": 53.33
+    },
+    "timer_alarm": {
+      "count": 30,
+      "avg_confidence": 0.841,
+      "ambiguity_rate": 30.0
+    },
+    "weather": {
+      "count": 30,
+      "avg_confidence": 0.836,
+      "ambiguity_rate": 26.67
+    },
+    "shopping": {
+      "count": 30,
+      "avg_confidence": 0.807,
+      "ambiguity_rate": 33.33
+    },
+    "general_knowledge": {
+      "count": 30,
+      "avg_confidence": 0.813,
+      "ambiguity_rate": 30.0
+    }
+  }
+}
